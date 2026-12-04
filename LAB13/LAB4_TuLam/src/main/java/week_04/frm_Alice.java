@@ -11,84 +11,169 @@ public class frm_Alice extends javax.swing.JFrame {
     private PublicKey peerKey;    // khóa công khai của Bob
     private byte[] secret;        // bí mật chung
 
-    private javax.swing.JTextArea txt_mykey, txt_peerkey, txt_secret;
-    private javax.swing.JTextField txt_fingerprint, txt_deskey;
-    private javax.swing.JButton btn_generate, btn_display, btn_secret, btn_encryptkey;
-    private javax.swing.JLabel lbl_status;
 
     public frm_Alice() {
         initComponents();
         setLocationRelativeTo(null);
     }
 
-    private javax.swing.JLabel label(String text, int x, int y, int w, int h) {
-        javax.swing.JLabel l = new javax.swing.JLabel(text);
-        l.setBounds(x, y, w, h);
-        getContentPane().add(l);
-        return l;
-    }
-
-    private javax.swing.JButton button(String text, int x, int y, int w) {
-        javax.swing.JButton b = new javax.swing.JButton(text);
-        b.setBounds(x, y, w, 30);
-        getContentPane().add(b);
-        return b;
-    }
-
-    private javax.swing.JTextArea area(int x, int y, int w, int h, boolean editable) {
-        javax.swing.JTextArea t = new javax.swing.JTextArea(2, 20);
-        t.setLineWrap(true);
-        t.setEditable(editable);
-        javax.swing.JScrollPane sp = new javax.swing.JScrollPane(t);
-        sp.setBounds(x, y, w, h);
-        getContentPane().add(sp);
-        return t;
-    }
-
-    private javax.swing.JTextField field(String text, int x, int y, int w, boolean editable) {
-        javax.swing.JTextField t = new javax.swing.JTextField(text);
-        t.setBounds(x, y, w, 28);
-        t.setEditable(editable);
-        getContentPane().add(t);
-        return t;
-    }
-
+    // <editor-fold defaultstate="collapsed" desc="Generated Code">//GEN-BEGIN:initComponents
+    @SuppressWarnings("unchecked")
     private void initComponents() {
+
+        jLabel1 = new javax.swing.JLabel();
+        btn_generate = new javax.swing.JButton();
+        jLabel2 = new javax.swing.JLabel();
+        jLabel3 = new javax.swing.JLabel();
+        jScrollPane1 = new javax.swing.JScrollPane();
+        txt_mykey = new javax.swing.JTextArea();
+        btn_display = new javax.swing.JButton();
+        jLabel4 = new javax.swing.JLabel();
+        jLabel5 = new javax.swing.JLabel();
+        jScrollPane2 = new javax.swing.JScrollPane();
+        txt_peerkey = new javax.swing.JTextArea();
+        btn_secret = new javax.swing.JButton();
+        jLabel6 = new javax.swing.JLabel();
+        jScrollPane3 = new javax.swing.JScrollPane();
+        txt_secret = new javax.swing.JTextArea();
+        jLabel7 = new javax.swing.JLabel();
+        txt_fingerprint = new javax.swing.JTextField();
+        jLabel8 = new javax.swing.JLabel();
+        btn_encryptkey = new javax.swing.JButton();
+        jLabel9 = new javax.swing.JLabel();
+        jLabel10 = new javax.swing.JLabel();
+        txt_deskey = new javax.swing.JTextField();
+        lbl_status = new javax.swing.JLabel();
+
         setDefaultCloseOperation(javax.swing.WindowConstants.DISPOSE_ON_CLOSE);
         setTitle("Alice - Diffie-Hellman");
+        setPreferredSize(new java.awt.Dimension(696, 635));
         getContentPane().setLayout(null);
 
-        label("ALICE - TRAO ĐỔI KHÓA DIFFIE-HELLMAN", 20, 12, 640, 34).setFont(new java.awt.Font("Dialog", java.awt.Font.BOLD, 18));
-        btn_generate = button("Alice's Key Generate", 20, 58, 200);
-        btn_generate.addActionListener(evt -> btn_generateActionPerformed(evt));
-        label("→ lưu data_lab4\\A.pub", 230, 63, 250, 22);
-        label("Alice public key:", 20, 98, 130, 22);
-        txt_mykey = area(20, 120, 640, 50, false);
-        btn_display = button("Bob's Key Display", 20, 182, 200);
-        btn_display.addActionListener(evt -> btn_displayActionPerformed(evt));
-        label("← đọc data_lab4\\B.pub", 230, 187, 250, 22);
-        label("Bob public key:", 20, 222, 130, 22);
-        txt_peerkey = area(20, 244, 640, 50, false);
-        btn_secret = button("Make Secret Key", 20, 306, 200);
-        btn_secret.addActionListener(evt -> btn_secretActionPerformed(evt));
-        label("Shared secret:", 20, 346, 120, 22);
-        txt_secret = area(20, 368, 640, 50, false);
-        label("Vân tay SHA-256:", 20, 430, 130, 22);
-        txt_fingerprint = field("", 150, 427, 200, false);
-        label("(so sánh với form bên kia: phải giống nhau)", 360, 430, 300, 22);
-        btn_encryptkey = button("Encrypt Secret Key", 20, 466, 200);
-        btn_encryptkey.addActionListener(evt -> btn_encryptkeyActionPerformed(evt));
-        label("→ tạo khóa DES, lưu data_lab4\\A.txt", 230, 471, 400, 22);
-        label("Khóa DES (HEX):", 20, 510, 130, 22);
-        txt_deskey = field("", 150, 507, 200, false);
-        lbl_status = label("Sẵn sàng.", 20, 546, 640, 40);
+        jLabel1.setFont(new java.awt.Font("Dialog", 1, 18));
+        jLabel1.setText("ALICE - TRAO ĐỔI KHÓA DIFFIE-HELLMAN");
+        getContentPane().add(jLabel1);
+        jLabel1.setBounds(20, 12, 640, 34);
+
+        btn_generate.setText("Alice's Key Generate");
+        btn_generate.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                btn_generateActionPerformed(evt);
+            }
+        });
+        getContentPane().add(btn_generate);
+        btn_generate.setBounds(20, 58, 200, 30);
+
+        jLabel2.setText("→ lưu data_lab4\\A.pub");
+        getContentPane().add(jLabel2);
+        jLabel2.setBounds(230, 63, 250, 22);
+
+        jLabel3.setText("Alice public key:");
+        getContentPane().add(jLabel3);
+        jLabel3.setBounds(20, 98, 130, 22);
+
+        txt_mykey.setEditable(false);
+        txt_mykey.setColumns(20);
+        txt_mykey.setLineWrap(true);
+        txt_mykey.setRows(2);
+
+        jScrollPane1.setViewportView(txt_mykey);
+
+        getContentPane().add(jScrollPane1);
+        jScrollPane1.setBounds(20, 120, 640, 50);
+
+        btn_display.setText("Bob's Key Display");
+        btn_display.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                btn_displayActionPerformed(evt);
+            }
+        });
+        getContentPane().add(btn_display);
+        btn_display.setBounds(20, 182, 200, 30);
+
+        jLabel4.setText("← đọc data_lab4\\B.pub");
+        getContentPane().add(jLabel4);
+        jLabel4.setBounds(230, 187, 250, 22);
+
+        jLabel5.setText("Bob public key:");
+        getContentPane().add(jLabel5);
+        jLabel5.setBounds(20, 222, 130, 22);
+
+        txt_peerkey.setEditable(false);
+        txt_peerkey.setColumns(20);
+        txt_peerkey.setLineWrap(true);
+        txt_peerkey.setRows(2);
+
+        jScrollPane2.setViewportView(txt_peerkey);
+
+        getContentPane().add(jScrollPane2);
+        jScrollPane2.setBounds(20, 244, 640, 50);
+
+        btn_secret.setText("Make Secret Key");
+        btn_secret.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                btn_secretActionPerformed(evt);
+            }
+        });
+        getContentPane().add(btn_secret);
+        btn_secret.setBounds(20, 306, 200, 30);
+
+        jLabel6.setText("Shared secret:");
+        getContentPane().add(jLabel6);
+        jLabel6.setBounds(20, 346, 120, 22);
+
+        txt_secret.setEditable(false);
+        txt_secret.setColumns(20);
+        txt_secret.setLineWrap(true);
+        txt_secret.setRows(2);
+
+        jScrollPane3.setViewportView(txt_secret);
+
+        getContentPane().add(jScrollPane3);
+        jScrollPane3.setBounds(20, 368, 640, 50);
+
+        jLabel7.setText("Vân tay SHA-256:");
+        getContentPane().add(jLabel7);
+        jLabel7.setBounds(20, 430, 130, 22);
+
+        txt_fingerprint.setEditable(false);
+        getContentPane().add(txt_fingerprint);
+        txt_fingerprint.setBounds(150, 427, 200, 28);
+
+        jLabel8.setText("(so sánh với form bên kia: phải giống nhau)");
+        getContentPane().add(jLabel8);
+        jLabel8.setBounds(360, 430, 300, 22);
+
+        btn_encryptkey.setText("Encrypt Secret Key");
+        btn_encryptkey.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                btn_encryptkeyActionPerformed(evt);
+            }
+        });
+        getContentPane().add(btn_encryptkey);
+        btn_encryptkey.setBounds(20, 466, 200, 30);
+
+        jLabel9.setText("→ tạo khóa DES, lưu data_lab4\\A.txt");
+        getContentPane().add(jLabel9);
+        jLabel9.setBounds(230, 471, 400, 22);
+
+        jLabel10.setText("Khóa DES (HEX):");
+        getContentPane().add(jLabel10);
+        jLabel10.setBounds(20, 510, 130, 22);
+
+        txt_deskey.setEditable(false);
+        getContentPane().add(txt_deskey);
+        txt_deskey.setBounds(150, 507, 200, 28);
+
+        lbl_status.setText("Sẵn sàng.");
         lbl_status.setVerticalAlignment(javax.swing.SwingConstants.TOP);
+        getContentPane().add(lbl_status);
+        lbl_status.setBounds(20, 546, 640, 40);
 
-        getContentPane().setPreferredSize(new java.awt.Dimension(680, 596));
         pack();
-    }
+    }// </editor-fold>//GEN-END:initComponents
 
-    private void btn_generateActionPerformed(java.awt.event.ActionEvent evt) {
+    private void btn_generateActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btn_generateActionPerformed
         try {
             myKeys = CryptoUtil.generateDhKeyPair();               // Alice chọn tham số p, g
             LocalExchange.savePublicKey("A.pub", myKeys.getPublic());
@@ -104,9 +189,9 @@ public class frm_Alice extends javax.swing.JFrame {
             HistoryDao.tryInsert("Alice", "GENERATE_KEY", "FAIL");
             JOptionPane.showMessageDialog(this, ex.getMessage(), "Lỗi", JOptionPane.ERROR_MESSAGE);
         }
-    }
+    }//GEN-LAST:event_btn_generateActionPerformed
 
-    private void btn_displayActionPerformed(java.awt.event.ActionEvent evt) {
+    private void btn_displayActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btn_displayActionPerformed
         try {
             peerKey = LocalExchange.loadPublicKey("B.pub");
             txt_peerkey.setText(CryptoUtil.toBase64(peerKey.getEncoded()));
@@ -116,9 +201,9 @@ public class frm_Alice extends javax.swing.JFrame {
             HistoryDao.tryInsert("Alice", "READ_B.PUB", "FAIL");
             JOptionPane.showMessageDialog(this, ex.getMessage(), "Lỗi", JOptionPane.ERROR_MESSAGE);
         }
-    }
+    }//GEN-LAST:event_btn_displayActionPerformed
 
-    private void btn_secretActionPerformed(java.awt.event.ActionEvent evt) {
+    private void btn_secretActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btn_secretActionPerformed
         if (myKeys == null || peerKey == null) {
             JOptionPane.showMessageDialog(this, "Cần bấm Alice's Key Generate và Bob's Key Display trước.");
             return;
@@ -133,9 +218,9 @@ public class frm_Alice extends javax.swing.JFrame {
             HistoryDao.tryInsert("Alice", "MAKE_SECRET", "FAIL");
             JOptionPane.showMessageDialog(this, ex.getMessage(), "Lỗi", JOptionPane.ERROR_MESSAGE);
         }
-    }
+    }//GEN-LAST:event_btn_secretActionPerformed
 
-    private void btn_encryptkeyActionPerformed(java.awt.event.ActionEvent evt) {
+    private void btn_encryptkeyActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btn_encryptkeyActionPerformed
         if (secret == null) {
             JOptionPane.showMessageDialog(this, "Hãy bấm Make Secret Key trước.");
             return;
@@ -150,9 +235,17 @@ public class frm_Alice extends javax.swing.JFrame {
             HistoryDao.tryInsert("Alice", "SAVE_A.TXT", "FAIL");
             JOptionPane.showMessageDialog(this, ex.getMessage(), "Lỗi", JOptionPane.ERROR_MESSAGE);
         }
-    }
+    }//GEN-LAST:event_btn_encryptkeyActionPerformed
 
     public static void main(String[] args) {
         java.awt.EventQueue.invokeLater(() -> new frm_Alice().setVisible(true));
     }
+
+    // Variables declaration - do not modify//GEN-BEGIN:variables
+    private javax.swing.JButton btn_display, btn_encryptkey, btn_generate, btn_secret;
+    private javax.swing.JLabel jLabel1, jLabel10, jLabel2, jLabel3, jLabel4, jLabel5, jLabel6, jLabel7, jLabel8, jLabel9, lbl_status;
+    private javax.swing.JScrollPane jScrollPane1, jScrollPane2, jScrollPane3;
+    private javax.swing.JTextArea txt_mykey, txt_peerkey, txt_secret;
+    private javax.swing.JTextField txt_deskey, txt_fingerprint;
+    // End of variables declaration//GEN-END:variables
 }

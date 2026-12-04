@@ -11,7 +11,7 @@
 
 ## Nội dung nộp
 
-- `LAB3_TuLam/` – project Maven `LAB3_MaHoaKhoaCongKhai` (`pom.xml`, `src/main/java/week_03/*.java`, `sql/*.sql`). Không có `.form` (xem sự cố 3).
+- `LAB3_TuLam/` – project Maven `LAB3_MaHoaKhoaCongKhai` (`pom.xml`, `src/main/java/week_03/*.java`, `sql/*.sql`). Có kèm `frm_*.form` (xem sự cố 3 – chưa kiểm chứng trong NetBeans).
 - `LAB3_TuLam.zip` – gói ZIP (không chứa `target/`).
 - `11DH_THMT-Lab12_1150080072-NguyenVanSang.docx` – báo cáo.
 - `evidence/` + `evidence_sha256.csv` – ảnh bằng chứng.
@@ -32,7 +32,7 @@ java -cp target/classes week_03.RSADemo                            # bài 3.1 (c
 
 1. **JRE headless**: Swing không chạy. Dùng JDK 17 đầy đủ trong thư mục tạm, chạy trên Xvfb.
 2. **Chụp ảnh**: không dùng `java.awt.Robot` (dưới Wayland làm GNOME bật hộp thoại chia sẻ màn hình liên tục); dùng ImageMagick `import` trên Xvfb.
-3. **Không có NetBeans** → không có `.form`; form viết bằng mã Swing (bố cục tuyệt đối), cùng tên biến như bảng điều khiển của đề. Yêu cầu "tệp .form" **chưa đáp ứng**; tiêu đề/chữ giữ nguyên.
+3. **.form tạo tự động, chưa kiểm chứng trong NetBeans**: Tệp .form được TẠO TỰ ĐỘNG bằng công cụ của tôi từ chính các cửa sổ đang chạy (Null Layout, tên biến, vị trí, kích thước, sự kiện) và mã Java đã được sắp lại theo khung NetBeans (vùng GEN-BEGIN/GEN-END). Tôi KHÔNG có NetBeans nên chưa mở thử các tệp .form trong GUI Builder: đã kiểm chứng rằng mã sinh ra biên dịch được và cửa sổ giống hệt bản cũ (so từng điểm ảnh, 35 form), nhưng việc NetBeans đọc được .form thì chưa kiểm chứng.
 4. **Không có SSMS** → ảnh truy vấn là kết quả `sqlcmd` trong container.
 5. **RSADemo (Output)**: chạy bằng cách chuyển hai dòng nhập qua stdin nên terminal không hiện chữ gõ; khi dựng ảnh Output tôi **chèn lại hai giá trị đã nhập (2048/3072, HELLO RSA) vào đúng sau câu hỏi**. Kết quả chương trình giữ nguyên, bản mã khác bản mẫu của đề vì OAEP ngẫu nhiên.
 6. **Khóa riêng hiện trên form**: ô Private key của form hiển thị khóa riêng (đúng thiết kế của đề). Các khóa trong ảnh là **khóa thử nghiệm sinh tạm, đã bỏ**; ảnh nội dung tệp khóa có che dòng PRIVATE.

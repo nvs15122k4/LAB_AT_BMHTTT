@@ -5,9 +5,6 @@ import javax.swing.JOptionPane;
 /** RSA + AES Cipher - giao diện Swing dựng bằng mã (bố cục tuyệt đối, cùng tên biến như bảng điều khiển của đề). */
 public class frm_RSA_AES extends javax.swing.JFrame {
 
-    private javax.swing.JTextArea txt_public, txt_private, txt_plaintext, txt_ciphertext;
-    private javax.swing.JButton btn_generate, btn_savekeys, btn_loadkeys, btn_encrypt, btn_decrypt, btn_tamper;
-    private javax.swing.JLabel lbl_status;
     private final RSA_AES_Cipher hybrid = new RSA_AES_Cipher();
 
     public frm_RSA_AES() {
@@ -15,62 +12,156 @@ public class frm_RSA_AES extends javax.swing.JFrame {
         setLocationRelativeTo(null);
     }
 
-    private javax.swing.JLabel label(String text, int x, int y, int w, int h) {
-        javax.swing.JLabel l = new javax.swing.JLabel(text);
-        l.setBounds(x, y, w, h);
-        getContentPane().add(l);
-        return l;
-    }
-
-    private javax.swing.JButton button(String text, int x, int y, int w) {
-        javax.swing.JButton b = new javax.swing.JButton(text);
-        b.setBounds(x, y, w, 30);
-        getContentPane().add(b);
-        return b;
-    }
-
-    private javax.swing.JTextArea area(int y, int h, boolean editable) {
-        javax.swing.JTextArea t = new javax.swing.JTextArea(2, 20);
-        t.setLineWrap(true);
-        t.setEditable(editable);
-        javax.swing.JScrollPane sp = new javax.swing.JScrollPane(t);
-        sp.setBounds(20, y, 640, h);
-        getContentPane().add(sp);
-        return t;
-    }
-
+    // <editor-fold defaultstate="collapsed" desc="Generated Code">//GEN-BEGIN:initComponents
+    @SuppressWarnings("unchecked")
     private void initComponents() {
+
+        jLabel1 = new javax.swing.JLabel();
+        jLabel2 = new javax.swing.JLabel();
+        jScrollPane1 = new javax.swing.JScrollPane();
+        txt_public = new javax.swing.JTextArea();
+        jLabel3 = new javax.swing.JLabel();
+        jScrollPane2 = new javax.swing.JScrollPane();
+        txt_private = new javax.swing.JTextArea();
+        btn_generate = new javax.swing.JButton();
+        btn_savekeys = new javax.swing.JButton();
+        btn_loadkeys = new javax.swing.JButton();
+        jLabel4 = new javax.swing.JLabel();
+        jScrollPane3 = new javax.swing.JScrollPane();
+        txt_plaintext = new javax.swing.JTextArea();
+        jLabel5 = new javax.swing.JLabel();
+        jScrollPane4 = new javax.swing.JScrollPane();
+        txt_ciphertext = new javax.swing.JTextArea();
+        btn_encrypt = new javax.swing.JButton();
+        btn_decrypt = new javax.swing.JButton();
+        btn_tamper = new javax.swing.JButton();
+        lbl_status = new javax.swing.JLabel();
+
         setDefaultCloseOperation(javax.swing.WindowConstants.DISPOSE_ON_CLOSE);
         setTitle("RSA + AES Cipher");
+        setPreferredSize(new java.awt.Dimension(696, 613));
         getContentPane().setLayout(null);
 
-        label("HỆ MÃ LAI RSA + AES-GCM (VĂN BẢN DÀI)", 20, 12, 640, 34).setFont(new java.awt.Font("Dialog", java.awt.Font.BOLD, 18));
-        label("Public key:", 20, 54, 100, 22);
-        txt_public = area(76, 46, false);
-        label("Private key:", 20, 126, 100, 22);
-        txt_private = area(148, 46, false);
-        btn_generate = button("Generate Keys", 20, 198, 140);
-        btn_generate.addActionListener(evt -> btn_generateActionPerformed(evt));
-        btn_savekeys = button("Save Keys", 170, 198, 120);
-        btn_savekeys.addActionListener(evt -> btn_savekeysActionPerformed(evt));
-        btn_loadkeys = button("Load Keys", 300, 198, 120);
-        btn_loadkeys.addActionListener(evt -> btn_loadkeysActionPerformed(evt));
-        label("Plaintext:", 20, 244, 100, 22);
-        txt_plaintext = area(268, 90, true);
-        label("Ciphertext:", 20, 364, 100, 22);
-        txt_ciphertext = area(388, 90, true);
-        btn_encrypt = button("Encrypt", 20, 488, 110);
-        btn_encrypt.addActionListener(evt -> btn_encryptActionPerformed(evt));
-        btn_decrypt = button("Decrypt", 140, 488, 110);
-        btn_decrypt.addActionListener(evt -> btn_decryptActionPerformed(evt));
-        btn_tamper = button("Sửa 1 ký tự bản mã", 260, 488, 180);
-        btn_tamper.addActionListener(evt -> btn_tamperActionPerformed(evt));
-        lbl_status = label("Bấm Generate Keys hoặc Load Keys.", 20, 528, 640, 36);
-        lbl_status.setVerticalAlignment(javax.swing.SwingConstants.TOP);
+        jLabel1.setFont(new java.awt.Font("Dialog", 1, 18));
+        jLabel1.setText("HỆ MÃ LAI RSA + AES-GCM (VĂN BẢN DÀI)");
+        getContentPane().add(jLabel1);
+        jLabel1.setBounds(20, 12, 640, 34);
 
-        getContentPane().setPreferredSize(new java.awt.Dimension(680, 574));
+        jLabel2.setText("Public key:");
+        getContentPane().add(jLabel2);
+        jLabel2.setBounds(20, 54, 100, 22);
+
+        txt_public.setEditable(false);
+        txt_public.setColumns(20);
+        txt_public.setLineWrap(true);
+        txt_public.setRows(2);
+
+        jScrollPane1.setViewportView(txt_public);
+
+        getContentPane().add(jScrollPane1);
+        jScrollPane1.setBounds(20, 76, 640, 46);
+
+        jLabel3.setText("Private key:");
+        getContentPane().add(jLabel3);
+        jLabel3.setBounds(20, 126, 100, 22);
+
+        txt_private.setEditable(false);
+        txt_private.setColumns(20);
+        txt_private.setLineWrap(true);
+        txt_private.setRows(2);
+
+        jScrollPane2.setViewportView(txt_private);
+
+        getContentPane().add(jScrollPane2);
+        jScrollPane2.setBounds(20, 148, 640, 46);
+
+        btn_generate.setText("Generate Keys");
+        btn_generate.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                btn_generateActionPerformed(evt);
+            }
+        });
+        getContentPane().add(btn_generate);
+        btn_generate.setBounds(20, 198, 140, 30);
+
+        btn_savekeys.setText("Save Keys");
+        btn_savekeys.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                btn_savekeysActionPerformed(evt);
+            }
+        });
+        getContentPane().add(btn_savekeys);
+        btn_savekeys.setBounds(170, 198, 120, 30);
+
+        btn_loadkeys.setText("Load Keys");
+        btn_loadkeys.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                btn_loadkeysActionPerformed(evt);
+            }
+        });
+        getContentPane().add(btn_loadkeys);
+        btn_loadkeys.setBounds(300, 198, 120, 30);
+
+        jLabel4.setText("Plaintext:");
+        getContentPane().add(jLabel4);
+        jLabel4.setBounds(20, 244, 100, 22);
+
+        txt_plaintext.setColumns(20);
+        txt_plaintext.setLineWrap(true);
+        txt_plaintext.setRows(2);
+
+        jScrollPane3.setViewportView(txt_plaintext);
+
+        getContentPane().add(jScrollPane3);
+        jScrollPane3.setBounds(20, 268, 640, 90);
+
+        jLabel5.setText("Ciphertext:");
+        getContentPane().add(jLabel5);
+        jLabel5.setBounds(20, 364, 100, 22);
+
+        txt_ciphertext.setColumns(20);
+        txt_ciphertext.setLineWrap(true);
+        txt_ciphertext.setRows(2);
+
+        jScrollPane4.setViewportView(txt_ciphertext);
+
+        getContentPane().add(jScrollPane4);
+        jScrollPane4.setBounds(20, 388, 640, 90);
+
+        btn_encrypt.setText("Encrypt");
+        btn_encrypt.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                btn_encryptActionPerformed(evt);
+            }
+        });
+        getContentPane().add(btn_encrypt);
+        btn_encrypt.setBounds(20, 488, 110, 30);
+
+        btn_decrypt.setText("Decrypt");
+        btn_decrypt.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                btn_decryptActionPerformed(evt);
+            }
+        });
+        getContentPane().add(btn_decrypt);
+        btn_decrypt.setBounds(140, 488, 110, 30);
+
+        btn_tamper.setText("Sửa 1 ký tự bản mã");
+        btn_tamper.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                btn_tamperActionPerformed(evt);
+            }
+        });
+        getContentPane().add(btn_tamper);
+        btn_tamper.setBounds(260, 488, 180, 30);
+
+        lbl_status.setText("Bấm Generate Keys hoặc Load Keys.");
+        lbl_status.setVerticalAlignment(javax.swing.SwingConstants.TOP);
+        getContentPane().add(lbl_status);
+        lbl_status.setBounds(20, 528, 640, 36);
+
         pack();
-    }
+    }// </editor-fold>//GEN-END:initComponents
 
     /** Hiện khóa công khai / khóa riêng (Base64) lên form. */
     private void showKeys() {
@@ -80,7 +171,7 @@ public class frm_RSA_AES extends javax.swing.JFrame {
         txt_private.setCaretPosition(0);
     }
 
-    private void btn_generateActionPerformed(java.awt.event.ActionEvent evt) {
+    private void btn_generateActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btn_generateActionPerformed
         try {
             hybrid.generateKeys();
             showKeys();
@@ -89,9 +180,9 @@ public class frm_RSA_AES extends javax.swing.JFrame {
             JOptionPane.showMessageDialog(this, "Không tạo được khóa: " + ex.getMessage(),
                     "Lỗi", JOptionPane.ERROR_MESSAGE);
         }
-    }
+    }//GEN-LAST:event_btn_generateActionPerformed
 
-    private void btn_savekeysActionPerformed(java.awt.event.ActionEvent evt) {
+    private void btn_savekeysActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btn_savekeysActionPerformed
         if (txt_public.getText().isEmpty()) {
             JOptionPane.showMessageDialog(this, "Chưa có khóa để lưu.");
             return;
@@ -101,9 +192,9 @@ public class frm_RSA_AES extends javax.swing.JFrame {
         if (path != null) {
             lbl_status.setText("Đã lưu khóa vào: " + path + " (giữ bí mật dòng PRIVATE).");
         }
-    }
+    }//GEN-LAST:event_btn_savekeysActionPerformed
 
-    private void btn_loadkeysActionPerformed(java.awt.event.ActionEvent evt) {
+    private void btn_loadkeysActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btn_loadkeysActionPerformed
         String content = FileTextIO.openString(this);
         if (content == null) {
             return;
@@ -118,9 +209,9 @@ public class frm_RSA_AES extends javax.swing.JFrame {
             JOptionPane.showMessageDialog(this, "Tệp khóa không hợp lệ: " + ex.getMessage(),
                     "Lỗi", JOptionPane.ERROR_MESSAGE);
         }
-    }
+    }//GEN-LAST:event_btn_loadkeysActionPerformed
 
-    private void btn_encryptActionPerformed(java.awt.event.ActionEvent evt) {
+    private void btn_encryptActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btn_encryptActionPerformed
         String plaintext = txt_plaintext.getText();
         if (plaintext.isEmpty()) {
             JOptionPane.showMessageDialog(this, "Hãy nhập Plaintext trước khi mã hóa.");
@@ -137,9 +228,9 @@ public class frm_RSA_AES extends javax.swing.JFrame {
             JOptionPane.showMessageDialog(this, "Mã hóa thất bại: " + ex.getMessage(),
                     "Lỗi", JOptionPane.ERROR_MESSAGE);
         }
-    }
+    }//GEN-LAST:event_btn_encryptActionPerformed
 
-    private void btn_decryptActionPerformed(java.awt.event.ActionEvent evt) {
+    private void btn_decryptActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btn_decryptActionPerformed
         String ciphertext = txt_ciphertext.getText();
         if (ciphertext.isEmpty()) {
             JOptionPane.showMessageDialog(this, "Hãy nhập Ciphertext trước khi giải mã.");
@@ -156,9 +247,9 @@ public class frm_RSA_AES extends javax.swing.JFrame {
             JOptionPane.showMessageDialog(this, "Giải mã thất bại: sai khóa riêng hoặc bản mã bị sửa.\n" + ex,
                     "Giải mã thất bại", JOptionPane.ERROR_MESSAGE);
         }
-    }
+    }//GEN-LAST:event_btn_decryptActionPerformed
 
-    private void btn_tamperActionPerformed(java.awt.event.ActionEvent evt) {
+    private void btn_tamperActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btn_tamperActionPerformed
         String c = txt_ciphertext.getText();
         if (c.length() < 400) {
             JOptionPane.showMessageDialog(this, "Hãy Encrypt trước.");
@@ -168,9 +259,16 @@ public class frm_RSA_AES extends javax.swing.JFrame {
         char replaced = c.charAt(i) == 'A' ? 'B' : 'A';
         txt_ciphertext.setText(c.substring(0, i) + replaced + c.substring(i + 1));
         lbl_status.setText("Đã sửa ký tự thứ " + i + " của bản mã. Bấm Decrypt để xem AES-GCM phát hiện.");
-    }
+    }//GEN-LAST:event_btn_tamperActionPerformed
 
     public static void main(String[] args) {
         java.awt.EventQueue.invokeLater(() -> new frm_RSA_AES().setVisible(true));
     }
+
+    // Variables declaration - do not modify//GEN-BEGIN:variables
+    private javax.swing.JButton btn_decrypt, btn_encrypt, btn_generate, btn_loadkeys, btn_savekeys, btn_tamper;
+    private javax.swing.JLabel jLabel1, jLabel2, jLabel3, jLabel4, jLabel5, lbl_status;
+    private javax.swing.JScrollPane jScrollPane1, jScrollPane2, jScrollPane3, jScrollPane4;
+    private javax.swing.JTextArea txt_ciphertext, txt_plaintext, txt_private, txt_public;
+    // End of variables declaration//GEN-END:variables
 }

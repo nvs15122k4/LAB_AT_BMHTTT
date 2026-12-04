@@ -20,7 +20,7 @@
 
 ## Nội dung nộp
 
-- `LAB1_TuLam/` – project Maven (`pom.xml`, `src/main/java/week_01/*.java`, `sql/*.sql`). Không có `.form` (xem sự cố 3).
+- `LAB1_TuLam/` – project Maven (`pom.xml`, `src/main/java/week_01/*.java`, `sql/*.sql`). Có kèm `frm_*.form` (xem sự cố 3 – chưa kiểm chứng trong NetBeans).
 - `LAB1_TuLam.zip` – gói ZIP đã kiểm tra giải nén được (`unzip -t`), không chứa `target/`.
 - `11DH_THMT-Lab10_1150080072-NguyenVanSang.docx` – báo cáo.
 - `evidence/` + `evidence_sha256.csv` – 51 ảnh bằng chứng.
@@ -33,7 +33,7 @@ Chạy thử: `cd LAB1_TuLam && mvn package dependency:copy-dependencies && java
 
 1. **JRE headless**: Swing không chạy, `Robot` báo `headless environment`. Tải JDK 17 đầy đủ vào thư mục tạm, chạy trên Xvfb.
 2. **Hộp thoại "Remote Desktop – Share your screen" bật liên tục** trên màn hình thật: do `java.awt.Robot` dưới phiên Wayland xin quyền chia sẻ màn hình mỗi lần chụp. Đã dừng tiến trình, đổi sang chụp bằng ImageMagick trên Xvfb (không đụng màn hình thật), chạy lại toàn bộ.
-3. **Không có NetBeans** → không tạo được `.form`. Form viết trực tiếp bằng mã Swing, cùng tên biến/thuộc tính/vị trí như đề. Yêu cầu "gồm các tệp .form" của đề **chưa đáp ứng**.
+3. **.form tạo tự động, chưa kiểm chứng trong NetBeans**: Tệp .form được TẠO TỰ ĐỘNG bằng công cụ của tôi từ chính các cửa sổ đang chạy (Null Layout, tên biến, vị trí, kích thước, sự kiện) và mã Java đã được sắp lại theo khung NetBeans (vùng GEN-BEGIN/GEN-END). Tôi KHÔNG có NetBeans nên chưa mở thử các tệp .form trong GUI Builder: đã kiểm chứng rằng mã sinh ra biên dịch được và cửa sổ giống hệt bản cũ (so từng điểm ảnh, 35 form), nhưng việc NetBeans đọc được .form thì chưa kiểm chứng.
 4. **Không có SSMS trên Linux** → ảnh `13_sqlcmd_kiem_tra_du_lieu.png` là kết quả `sqlcmd` (chạy trong container, cổng 1433 nội bộ), không phải ảnh SSMS.
 5. Các nút **Open/Save File** (JFileChooser) chưa được thao tác trong lần chạy tự động, chưa có ảnh.
 6. Cột "Thời gian" của frm_LichSu bị cắt bớt vì độ rộng cột mặc định (không ảnh hưởng dữ liệu; dữ liệu đầy đủ ở ảnh 13).

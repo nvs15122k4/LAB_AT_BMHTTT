@@ -11,7 +11,7 @@
 
 ## Nội dung nộp
 
-- `LAB4_TuLam/` – project Maven `LAB4_DHSocket` (`pom.xml`, `src/main/java/week_04/*.java`, `sql/*.sql`). Không có `.form` (xem sự cố 3).
+- `LAB4_TuLam/` – project Maven `LAB4_DHSocket` (`pom.xml`, `src/main/java/week_04/*.java`, `sql/*.sql`). Có kèm `frm_*.form` (xem sự cố 3 – chưa kiểm chứng trong NetBeans).
 - `LAB4_TuLam.zip` – gói ZIP (không chứa `target/`, `data_lab4/`).
 - `11DH_THMT-Lab13_1150080072-NguyenVanSang.docx` – báo cáo.
 - `evidence/` + `evidence_sha256.csv` – ảnh bằng chứng.
@@ -33,7 +33,7 @@ java -cp target/classes week_04.socket_Client      # CLI: chạy sau
 
 1. **JRE headless**: dùng JDK 17 đầy đủ trong thư mục tạm, chạy Swing trên Xvfb.
 2. **Chụp ảnh**: không dùng `java.awt.Robot` (làm GNOME bật hộp thoại chia sẻ màn hình); dùng ImageMagick `import`.
-3. **Không có NetBeans** → không có `.form`; form viết bằng mã Swing, cùng tên biến như đề. Yêu cầu "tệp .form" **chưa đáp ứng**.
+3. **.form tạo tự động, chưa kiểm chứng trong NetBeans**: Tệp .form được TẠO TỰ ĐỘNG bằng công cụ của tôi từ chính các cửa sổ đang chạy (Null Layout, tên biến, vị trí, kích thước, sự kiện) và mã Java đã được sắp lại theo khung NetBeans (vùng GEN-BEGIN/GEN-END). Tôi KHÔNG có NetBeans nên chưa mở thử các tệp .form trong GUI Builder: đã kiểm chứng rằng mã sinh ra biên dịch được và cửa sổ giống hệt bản cũ (so từng điểm ảnh, 35 form), nhưng việc NetBeans đọc được .form thì chưa kiểm chứng.
 4. **Không có SSMS** → ảnh truy vấn là kết quả `sqlcmd`.
 5. **CLI chạy qua stdin**: terminal không hiện chữ gõ; khi dựng ảnh Output của Client tôi **chèn lại ba dòng đã nhập** (`Hello Server`, `Xin chao Lab 4`, `exit`) ngay sau câu hỏi. Kết quả chương trình giữ nguyên.
 6. **Lần chạy ảnh đầu bị treo**: harness của tôi gọi `doClick` ngay trước một hộp thoại lỗi modal nên khóa luồng; đã sửa harness (không phải lỗi của ứng dụng), xóa dữ liệu thử rồi chạy lại toàn bộ.

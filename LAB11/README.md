@@ -11,7 +11,7 @@
 
 ## Nội dung nộp
 
-- `LAB2_TuLam/` – project Maven (`pom.xml`, `src/main/java/week_02/*.java`, `sql/*.sql`, `python/aes_cbc_gui.py`). Không có `.form` (xem sự cố 3).
+- `LAB2_TuLam/` – project Maven (`pom.xml`, `src/main/java/week_02/*.java`, `sql/*.sql`, `python/aes_cbc_gui.py`). Có kèm `frm_*.form` (xem sự cố 3 – chưa kiểm chứng trong NetBeans).
 - `LAB2_TuLam.zip` – gói ZIP đã kiểm tra giải nén (`unzip -t`), không chứa `target/`.
 - `11DH_THMT-Lab11_1150080072-NguyenVanSang.docx` – báo cáo.
 - `evidence/` + `evidence_sha256.csv` – 50 ảnh bằng chứng.
@@ -36,7 +36,7 @@ python python/aes_cbc_gui.py --self-test   # hoặc không tham số để mở 
 
 1. **JRE headless**: Swing không chạy. Tải JDK 17 đầy đủ vào thư mục tạm, chạy trên Xvfb.
 2. **Chụp ảnh**: không dùng `java.awt.Robot` vì dưới Wayland nó làm GNOME bật hộp thoại "chia sẻ màn hình" liên tục (đã gặp ở Lab10); dùng ImageMagick `import` trên Xvfb.
-3. **Không có NetBeans** → không có `.form`; form viết bằng mã Swing, cùng tên biến như đề. Yêu cầu "gồm các tệp .form" **chưa đáp ứng**.
+3. **.form tạo tự động, chưa kiểm chứng trong NetBeans**: Tệp .form được TẠO TỰ ĐỘNG bằng công cụ của tôi từ chính các cửa sổ đang chạy (Null Layout, tên biến, vị trí, kích thước, sự kiện) và mã Java đã được sắp lại theo khung NetBeans (vùng GEN-BEGIN/GEN-END). Tôi KHÔNG có NetBeans nên chưa mở thử các tệp .form trong GUI Builder: đã kiểm chứng rằng mã sinh ra biên dịch được và cửa sổ giống hệt bản cũ (so từng điểm ảnh, 35 form), nhưng việc NetBeans đọc được .form thì chưa kiểm chứng.
 4. **Không có SSMS** → ảnh truy vấn là kết quả `sqlcmd` trong container.
 5. **Python**: bọc `import tkinter` bằng `try/except` để `--self-test` chạy được khi thiếu Tk (khác nhẹ so với mã gốc).
 6. **Twofish đổi IV**: giải mã bằng IV khác không báo lỗi đệm mà trả bản rõ hỏng khối đầu (đúng bản chất CBC); đã ghi trong báo cáo.

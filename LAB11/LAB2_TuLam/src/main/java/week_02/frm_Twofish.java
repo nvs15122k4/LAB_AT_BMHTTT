@@ -4,84 +4,150 @@ import javax.swing.JOptionPane;
 
 /** Twofish Cipher - giao diện Swing dựng bằng mã (bố cục tuyệt đối, cùng tên biến như bảng điều khiển của đề). */
 public class frm_Twofish extends javax.swing.JFrame {
-    private javax.swing.JTextField txt_iv;
-    private javax.swing.JButton btn_iv;
 
-    private javax.swing.JTextArea txt_plaintext, txt_ciphertext;
-    private javax.swing.JTextField txt_key;
-    private javax.swing.JButton btn_encrypt, btn_decrypt, btn_save, btn_open;
-    private javax.swing.JLabel lbl_status;
 
     public frm_Twofish() {
         initComponents();
         setLocationRelativeTo(null);
     }
 
-    private javax.swing.JLabel label(String text, int x, int y, int w, int h) {
-        javax.swing.JLabel l = new javax.swing.JLabel(text);
-        l.setBounds(x, y, w, h);
-        getContentPane().add(l);
-        return l;
-    }
-
-    private javax.swing.JButton button(String text, int x, int y, int w) {
-        javax.swing.JButton b = new javax.swing.JButton(text);
-        b.setBounds(x, y, w, 30);
-        getContentPane().add(b);
-        return b;
-    }
-
-    private javax.swing.JTextArea area(int y) {
-        javax.swing.JTextArea t = new javax.swing.JTextArea(3, 20);
-        t.setLineWrap(true);
-        javax.swing.JScrollPane sp = new javax.swing.JScrollPane(t);
-        sp.setBounds(20, y, 570, 70);
-        getContentPane().add(sp);
-        return t;
-    }
-
+    // <editor-fold defaultstate="collapsed" desc="Generated Code">//GEN-BEGIN:initComponents
+    @SuppressWarnings("unchecked")
     private void initComponents() {
+
+        jLabel1 = new javax.swing.JLabel();
+        jLabel2 = new javax.swing.JLabel();
+        jScrollPane1 = new javax.swing.JScrollPane();
+        txt_plaintext = new javax.swing.JTextArea();
+        jLabel3 = new javax.swing.JLabel();
+        txt_key = new javax.swing.JTextField();
+        jLabel4 = new javax.swing.JLabel();
+        jLabel5 = new javax.swing.JLabel();
+        txt_iv = new javax.swing.JTextField();
+        btn_iv = new javax.swing.JButton();
+        jLabel6 = new javax.swing.JLabel();
+        jScrollPane2 = new javax.swing.JScrollPane();
+        txt_ciphertext = new javax.swing.JTextArea();
+        btn_encrypt = new javax.swing.JButton();
+        btn_decrypt = new javax.swing.JButton();
+        btn_save = new javax.swing.JButton();
+        btn_open = new javax.swing.JButton();
+        lbl_status = new javax.swing.JLabel();
+
         setDefaultCloseOperation(javax.swing.WindowConstants.DISPOSE_ON_CLOSE);
         setTitle("Twofish Cipher");
+        setPreferredSize(new java.awt.Dimension(726, 465));
         getContentPane().setLayout(null);
 
-        label("MẬT MÃ TWOFISH (CBC)", 20, 12, 570, 34).setFont(new java.awt.Font("Dialog", java.awt.Font.BOLD, 18));
-        label("Plaintext:", 20, 54, 100, 22);
-        txt_plaintext = area(78);
-        label("Key:", 20, 158, 100, 22);
-        txt_key = new javax.swing.JTextField("Twofish@Lab2");
-        txt_key.setBounds(120, 155, 220, 28);
+        jLabel1.setFont(new java.awt.Font("Dialog", 1, 18));
+        jLabel1.setText("MẬT MÃ TWOFISH (CBC)");
+        getContentPane().add(jLabel1);
+        jLabel1.setBounds(20, 12, 570, 34);
+
+        jLabel2.setText("Plaintext:");
+        getContentPane().add(jLabel2);
+        jLabel2.setBounds(20, 54, 100, 22);
+
+        txt_plaintext.setColumns(20);
+        txt_plaintext.setLineWrap(true);
+        txt_plaintext.setRows(3);
+
+        jScrollPane1.setViewportView(txt_plaintext);
+
+        getContentPane().add(jScrollPane1);
+        jScrollPane1.setBounds(20, 78, 570, 70);
+
+        jLabel3.setText("Key:");
+        getContentPane().add(jLabel3);
+        jLabel3.setBounds(20, 158, 100, 22);
+
+        txt_key.setText("Twofish@Lab2");
         getContentPane().add(txt_key);
-        label("Mật khẩu bất kỳ (khóa = SHA-256)", 350, 158, 330, 22);
-        label("IV (HEX):", 20, 194, 100, 22);
-        txt_iv = new javax.swing.JTextField("");
-        txt_iv.setBounds(120, 191, 330, 28);
+        txt_key.setBounds(120, 155, 220, 28);
+
+        jLabel4.setText("Mật khẩu bất kỳ (khóa = SHA-256)");
+        getContentPane().add(jLabel4);
+        jLabel4.setBounds(350, 158, 330, 22);
+
+        jLabel5.setText("IV (HEX):");
+        getContentPane().add(jLabel5);
+        jLabel5.setBounds(20, 194, 100, 22);
+
         getContentPane().add(txt_iv);
-        btn_iv = button("Generate IV", 460, 190, 130);
-        btn_iv.addActionListener(evt -> btn_ivActionPerformed(evt));
-        label("Ciphertext:", 20, 230, 100, 22);
-        txt_ciphertext = area(254);
-        btn_encrypt = button("Encrypt", 20, 334, 100);
-        btn_encrypt.addActionListener(evt -> btn_encryptActionPerformed(evt));
-        btn_decrypt = button("Decrypt", 130, 334, 100);
-        btn_decrypt.addActionListener(evt -> btn_decryptActionPerformed(evt));
-        btn_save = button("Save File", 240, 334, 120);
-        btn_save.addActionListener(evt -> btn_saveActionPerformed(evt));
-        btn_open = button("Open File", 370, 334, 120);
-        btn_open.addActionListener(evt -> btn_openActionPerformed(evt));
-        lbl_status = label("Sẵn sàng.", 20, 376, 570, 36);
+        txt_iv.setBounds(120, 191, 330, 28);
+
+        btn_iv.setText("Generate IV");
+        btn_iv.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                btn_ivActionPerformed(evt);
+            }
+        });
+        getContentPane().add(btn_iv);
+        btn_iv.setBounds(460, 190, 130, 30);
+
+        jLabel6.setText("Ciphertext:");
+        getContentPane().add(jLabel6);
+        jLabel6.setBounds(20, 230, 100, 22);
+
+        txt_ciphertext.setColumns(20);
+        txt_ciphertext.setLineWrap(true);
+        txt_ciphertext.setRows(3);
+
+        jScrollPane2.setViewportView(txt_ciphertext);
+
+        getContentPane().add(jScrollPane2);
+        jScrollPane2.setBounds(20, 254, 570, 70);
+
+        btn_encrypt.setText("Encrypt");
+        btn_encrypt.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                btn_encryptActionPerformed(evt);
+            }
+        });
+        getContentPane().add(btn_encrypt);
+        btn_encrypt.setBounds(20, 334, 100, 30);
+
+        btn_decrypt.setText("Decrypt");
+        btn_decrypt.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                btn_decryptActionPerformed(evt);
+            }
+        });
+        getContentPane().add(btn_decrypt);
+        btn_decrypt.setBounds(130, 334, 100, 30);
+
+        btn_save.setText("Save File");
+        btn_save.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                btn_saveActionPerformed(evt);
+            }
+        });
+        getContentPane().add(btn_save);
+        btn_save.setBounds(240, 334, 120, 30);
+
+        btn_open.setText("Open File");
+        btn_open.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                btn_openActionPerformed(evt);
+            }
+        });
+        getContentPane().add(btn_open);
+        btn_open.setBounds(370, 334, 120, 30);
+
+        lbl_status.setText("Sẵn sàng.");
         lbl_status.setVerticalAlignment(javax.swing.SwingConstants.TOP);
+        getContentPane().add(lbl_status);
+        lbl_status.setBounds(20, 376, 570, 36);
 
-        getContentPane().setPreferredSize(new java.awt.Dimension(710, 426));
         pack();
-    }
+    }// </editor-fold>//GEN-END:initComponents
 
-    private void btn_ivActionPerformed(java.awt.event.ActionEvent evt) {
+    private void btn_ivActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btn_ivActionPerformed
         txt_iv.setText(TwofishCipher.newIv());
         lbl_status.setText("Đã tạo IV ngẫu nhiên 16 byte. Giữ nguyên IV này để giải mã.");
-    }
+    }//GEN-LAST:event_btn_ivActionPerformed
 
-    private void btn_encryptActionPerformed(java.awt.event.ActionEvent evt) {
+    private void btn_encryptActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btn_encryptActionPerformed
         String plaintext = txt_plaintext.getText();
         if (plaintext.isEmpty()) {
             JOptionPane.showMessageDialog(this, "Hãy nhập Plaintext trước khi mã hóa.");
@@ -99,9 +165,9 @@ public class frm_Twofish extends javax.swing.JFrame {
             JOptionPane.showMessageDialog(this, "Mã hóa thất bại:\n" + ex.getMessage() + "",
                     "Lỗi", JOptionPane.ERROR_MESSAGE);
         }
-    }
+    }//GEN-LAST:event_btn_encryptActionPerformed
 
-    private void btn_decryptActionPerformed(java.awt.event.ActionEvent evt) {
+    private void btn_decryptActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btn_decryptActionPerformed
         String ciphertext = txt_ciphertext.getText();
         if (ciphertext.isEmpty()) {
             JOptionPane.showMessageDialog(this, "Hãy nhập Ciphertext trước khi giải mã.");
@@ -119,9 +185,9 @@ public class frm_Twofish extends javax.swing.JFrame {
             JOptionPane.showMessageDialog(this, "Giải mã thất bại: sai Key hoặc bản mã bị sửa.\n" + ex.getMessage() + "",
                     "Lỗi", JOptionPane.ERROR_MESSAGE);
         }
-    }
+    }//GEN-LAST:event_btn_decryptActionPerformed
 
-    private void btn_saveActionPerformed(java.awt.event.ActionEvent evt) {
+    private void btn_saveActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btn_saveActionPerformed
         if (txt_ciphertext.getText().isBlank()) {
             JOptionPane.showMessageDialog(this, "Chưa có bản mã để lưu.");
             return;
@@ -131,9 +197,9 @@ public class frm_Twofish extends javax.swing.JFrame {
         if (path != null) {
             lbl_status.setText("Đã lưu IV + bản mã vào: " + path);
         }
-    }
+    }//GEN-LAST:event_btn_saveActionPerformed
 
-    private void btn_openActionPerformed(java.awt.event.ActionEvent evt) {
+    private void btn_openActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btn_openActionPerformed
         String content = FileTextIO.openString(this);
         if (content == null) {
             return;
@@ -147,9 +213,17 @@ public class frm_Twofish extends javax.swing.JFrame {
             JOptionPane.showMessageDialog(this, ex.getMessage(),
                     "Tệp không hợp lệ", JOptionPane.ERROR_MESSAGE);
         }
-    }
+    }//GEN-LAST:event_btn_openActionPerformed
 
     public static void main(String[] args) {
         java.awt.EventQueue.invokeLater(() -> new frm_Twofish().setVisible(true));
     }
+
+    // Variables declaration - do not modify//GEN-BEGIN:variables
+    private javax.swing.JButton btn_decrypt, btn_encrypt, btn_iv, btn_open, btn_save;
+    private javax.swing.JLabel jLabel1, jLabel2, jLabel3, jLabel4, jLabel5, jLabel6, lbl_status;
+    private javax.swing.JScrollPane jScrollPane1, jScrollPane2;
+    private javax.swing.JTextArea txt_ciphertext, txt_plaintext;
+    private javax.swing.JTextField txt_iv, txt_key;
+    // End of variables declaration//GEN-END:variables
 }

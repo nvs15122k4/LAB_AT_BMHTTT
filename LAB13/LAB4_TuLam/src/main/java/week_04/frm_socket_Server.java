@@ -8,10 +8,6 @@ public class frm_socket_Server extends javax.swing.JFrame {
 
     private ServerWorker worker;     // server chạy ở luồng nền
 
-    private javax.swing.JTextField txt_port;
-    private javax.swing.JTextArea txt_log;
-    private javax.swing.JButton btn_start, btn_stop;
-    private javax.swing.JLabel lbl_status;
 
     public frm_socket_Server() {
         initComponents();
@@ -19,64 +15,83 @@ public class frm_socket_Server extends javax.swing.JFrame {
         btn_stop.setEnabled(false);
     }
 
-    private javax.swing.JLabel label(String text, int x, int y, int w, int h) {
-        javax.swing.JLabel l = new javax.swing.JLabel(text);
-        l.setBounds(x, y, w, h);
-        getContentPane().add(l);
-        return l;
-    }
-
-    private javax.swing.JButton button(String text, int x, int y, int w) {
-        javax.swing.JButton b = new javax.swing.JButton(text);
-        b.setBounds(x, y, w, 30);
-        getContentPane().add(b);
-        return b;
-    }
-
-    private javax.swing.JTextArea area(int x, int y, int w, int h, boolean editable) {
-        javax.swing.JTextArea t = new javax.swing.JTextArea(2, 20);
-        t.setLineWrap(true);
-        t.setEditable(editable);
-        javax.swing.JScrollPane sp = new javax.swing.JScrollPane(t);
-        sp.setBounds(x, y, w, h);
-        getContentPane().add(sp);
-        return t;
-    }
-
-    private javax.swing.JTextField field(String text, int x, int y, int w, boolean editable) {
-        javax.swing.JTextField t = new javax.swing.JTextField(text);
-        t.setBounds(x, y, w, 28);
-        t.setEditable(editable);
-        getContentPane().add(t);
-        return t;
-    }
-
+    // <editor-fold defaultstate="collapsed" desc="Generated Code">//GEN-BEGIN:initComponents
+    @SuppressWarnings("unchecked")
     private void initComponents() {
+
+        jLabel1 = new javax.swing.JLabel();
+        jLabel2 = new javax.swing.JLabel();
+        txt_port = new javax.swing.JTextField();
+        btn_start = new javax.swing.JButton();
+        btn_stop = new javax.swing.JButton();
+        jLabel3 = new javax.swing.JLabel();
+        jScrollPane1 = new javax.swing.JScrollPane();
+        txt_log = new javax.swing.JTextArea();
+        lbl_status = new javax.swing.JLabel();
+
         setDefaultCloseOperation(javax.swing.WindowConstants.DISPOSE_ON_CLOSE);
         setTitle("Socket Server - DH + AES-GCM");
+        setPreferredSize(new java.awt.Dimension(716, 469));
         getContentPane().setLayout(null);
 
-        label("TCP SOCKET SERVER (DIFFIE-HELLMAN + AES-GCM)", 20, 12, 680, 34).setFont(new java.awt.Font("Dialog", java.awt.Font.BOLD, 18));
-        label("Port:", 20, 62, 60, 22);
-        txt_port = field("12345", 80, 59, 100, true);
-        btn_start = button("Start", 200, 58, 100);
-        btn_start.addActionListener(evt -> btn_startActionPerformed(evt));
-        btn_stop = button("Stop", 310, 58, 100);
-        btn_stop.addActionListener(evt -> btn_stopActionPerformed(evt));
-        label("Nhật ký: bản mã nhận được và bản rõ sau khi giải mã", 20, 98, 640, 22);
-        txt_log = area(20, 122, 660, 260, false);
-        lbl_status = label("Server chưa chạy.", 20, 394, 660, 24);
+        jLabel1.setFont(new java.awt.Font("Dialog", 1, 18));
+        jLabel1.setText("TCP SOCKET SERVER (DIFFIE-HELLMAN + AES-GCM)");
+        getContentPane().add(jLabel1);
+        jLabel1.setBounds(20, 12, 680, 34);
 
-        getContentPane().setPreferredSize(new java.awt.Dimension(700, 430));
+        jLabel2.setText("Port:");
+        getContentPane().add(jLabel2);
+        jLabel2.setBounds(20, 62, 60, 22);
+
+        txt_port.setText("12345");
+        getContentPane().add(txt_port);
+        txt_port.setBounds(80, 59, 100, 28);
+
+        btn_start.setText("Start");
+        btn_start.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                btn_startActionPerformed(evt);
+            }
+        });
+        getContentPane().add(btn_start);
+        btn_start.setBounds(200, 58, 100, 30);
+
+        btn_stop.setText("Stop");
+        btn_stop.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                btn_stopActionPerformed(evt);
+            }
+        });
+        getContentPane().add(btn_stop);
+        btn_stop.setBounds(310, 58, 100, 30);
+
+        jLabel3.setText("Nhật ký: bản mã nhận được và bản rõ sau khi giải mã");
+        getContentPane().add(jLabel3);
+        jLabel3.setBounds(20, 98, 640, 22);
+
+        txt_log.setEditable(false);
+        txt_log.setColumns(20);
+        txt_log.setLineWrap(true);
+        txt_log.setRows(2);
+
+        jScrollPane1.setViewportView(txt_log);
+
+        getContentPane().add(jScrollPane1);
+        jScrollPane1.setBounds(20, 122, 660, 260);
+
+        lbl_status.setText("Server chưa chạy.");
+        getContentPane().add(lbl_status);
+        lbl_status.setBounds(20, 394, 660, 24);
+
         pack();
-    }
+    }// </editor-fold>//GEN-END:initComponents
 
     /** Thêm một dòng vào ô nhật ký (an toàn khi gọi từ luồng nền). */
     private void log(String line) {
         SwingUtilities.invokeLater(() -> txt_log.append(line + "\n"));
     }
 
-    private void btn_startActionPerformed(java.awt.event.ActionEvent evt) {
+    private void btn_startActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btn_startActionPerformed
         try {
             int port = Integer.parseInt(txt_port.getText().trim());
             worker = new ServerWorker(port, this::log);
@@ -87,18 +102,26 @@ public class frm_socket_Server extends javax.swing.JFrame {
         } catch (Exception ex) {
             JOptionPane.showMessageDialog(this, "Không mở được cổng: " + ex.getMessage(), "Lỗi", JOptionPane.ERROR_MESSAGE);
         }
-    }
+    }//GEN-LAST:event_btn_startActionPerformed
 
-    private void btn_stopActionPerformed(java.awt.event.ActionEvent evt) {
+    private void btn_stopActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btn_stopActionPerformed
         if (worker != null) {
             worker.stop();
         }
         btn_start.setEnabled(true);
         btn_stop.setEnabled(false);
         lbl_status.setText("Đã dừng server. " + HistoryDao.tryInsert("Server", "STOP", "SUCCESS"));
-    }
+    }//GEN-LAST:event_btn_stopActionPerformed
 
     public static void main(String[] args) {
         java.awt.EventQueue.invokeLater(() -> new frm_socket_Server().setVisible(true));
     }
+
+    // Variables declaration - do not modify//GEN-BEGIN:variables
+    private javax.swing.JButton btn_start, btn_stop;
+    private javax.swing.JLabel jLabel1, jLabel2, jLabel3, lbl_status;
+    private javax.swing.JScrollPane jScrollPane1;
+    private javax.swing.JTextArea txt_log;
+    private javax.swing.JTextField txt_port;
+    // End of variables declaration//GEN-END:variables
 }

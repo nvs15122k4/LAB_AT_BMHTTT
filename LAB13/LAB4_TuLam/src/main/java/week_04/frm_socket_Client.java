@@ -8,10 +8,6 @@ public class frm_socket_Client extends javax.swing.JFrame {
 
     private SocketProtocol.Channel channel;   // null = chưa kết nối
 
-    private javax.swing.JTextField txt_host, txt_port;
-    private javax.swing.JTextArea txt_message, txt_log;
-    private javax.swing.JButton btn_connect, btn_disconnect, btn_send;
-    private javax.swing.JLabel lbl_status;
 
     public frm_socket_Client() {
         initComponents();
@@ -20,65 +16,114 @@ public class frm_socket_Client extends javax.swing.JFrame {
         btn_disconnect.setEnabled(false);
     }
 
-    private javax.swing.JLabel label(String text, int x, int y, int w, int h) {
-        javax.swing.JLabel l = new javax.swing.JLabel(text);
-        l.setBounds(x, y, w, h);
-        getContentPane().add(l);
-        return l;
-    }
-
-    private javax.swing.JButton button(String text, int x, int y, int w) {
-        javax.swing.JButton b = new javax.swing.JButton(text);
-        b.setBounds(x, y, w, 30);
-        getContentPane().add(b);
-        return b;
-    }
-
-    private javax.swing.JTextArea area(int x, int y, int w, int h, boolean editable) {
-        javax.swing.JTextArea t = new javax.swing.JTextArea(2, 20);
-        t.setLineWrap(true);
-        t.setEditable(editable);
-        javax.swing.JScrollPane sp = new javax.swing.JScrollPane(t);
-        sp.setBounds(x, y, w, h);
-        getContentPane().add(sp);
-        return t;
-    }
-
-    private javax.swing.JTextField field(String text, int x, int y, int w, boolean editable) {
-        javax.swing.JTextField t = new javax.swing.JTextField(text);
-        t.setBounds(x, y, w, 28);
-        t.setEditable(editable);
-        getContentPane().add(t);
-        return t;
-    }
-
+    // <editor-fold defaultstate="collapsed" desc="Generated Code">//GEN-BEGIN:initComponents
+    @SuppressWarnings("unchecked")
     private void initComponents() {
+
+        jLabel1 = new javax.swing.JLabel();
+        jLabel2 = new javax.swing.JLabel();
+        txt_host = new javax.swing.JTextField();
+        jLabel3 = new javax.swing.JLabel();
+        txt_port = new javax.swing.JTextField();
+        btn_connect = new javax.swing.JButton();
+        btn_disconnect = new javax.swing.JButton();
+        jLabel4 = new javax.swing.JLabel();
+        jScrollPane1 = new javax.swing.JScrollPane();
+        txt_message = new javax.swing.JTextArea();
+        btn_send = new javax.swing.JButton();
+        jLabel5 = new javax.swing.JLabel();
+        jScrollPane2 = new javax.swing.JScrollPane();
+        txt_log = new javax.swing.JTextArea();
+        lbl_status = new javax.swing.JLabel();
+
         setDefaultCloseOperation(javax.swing.WindowConstants.DISPOSE_ON_CLOSE);
         setTitle("Socket Client - DH + AES-GCM");
+        setPreferredSize(new java.awt.Dimension(716, 483));
         getContentPane().setLayout(null);
 
-        label("TCP SOCKET CLIENT (DIFFIE-HELLMAN + AES-GCM)", 20, 12, 680, 34).setFont(new java.awt.Font("Dialog", java.awt.Font.BOLD, 18));
-        label("Server IP:", 20, 62, 70, 22);
-        txt_host = field("127.0.0.1", 95, 59, 150, true);
-        label("Port:", 260, 62, 40, 22);
-        txt_port = field("12345", 300, 59, 80, true);
-        btn_connect = button("Connect", 395, 58, 110);
-        btn_connect.addActionListener(evt -> btn_connectActionPerformed(evt));
-        btn_disconnect = button("Disconnect", 515, 58, 120);
-        btn_disconnect.addActionListener(evt -> btn_disconnectActionPerformed(evt));
-        label("Thông điệp:", 20, 98, 640, 22);
-        txt_message = area(20, 122, 660, 70, true);
-        btn_send = button("Send to Server", 20, 202, 160);
-        btn_send.addActionListener(evt -> btn_sendActionPerformed(evt));
-        label("Nhật ký phía Client:", 20, 242, 640, 22);
-        txt_log = area(20, 266, 660, 130, false);
-        lbl_status = label("Chưa kết nối.", 20, 408, 660, 24);
+        jLabel1.setFont(new java.awt.Font("Dialog", 1, 18));
+        jLabel1.setText("TCP SOCKET CLIENT (DIFFIE-HELLMAN + AES-GCM)");
+        getContentPane().add(jLabel1);
+        jLabel1.setBounds(20, 12, 680, 34);
 
-        getContentPane().setPreferredSize(new java.awt.Dimension(700, 444));
+        jLabel2.setText("Server IP:");
+        getContentPane().add(jLabel2);
+        jLabel2.setBounds(20, 62, 70, 22);
+
+        txt_host.setText("127.0.0.1");
+        getContentPane().add(txt_host);
+        txt_host.setBounds(95, 59, 150, 28);
+
+        jLabel3.setText("Port:");
+        getContentPane().add(jLabel3);
+        jLabel3.setBounds(260, 62, 40, 22);
+
+        txt_port.setText("12345");
+        getContentPane().add(txt_port);
+        txt_port.setBounds(300, 59, 80, 28);
+
+        btn_connect.setText("Connect");
+        btn_connect.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                btn_connectActionPerformed(evt);
+            }
+        });
+        getContentPane().add(btn_connect);
+        btn_connect.setBounds(395, 58, 110, 30);
+
+        btn_disconnect.setText("Disconnect");
+        btn_disconnect.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                btn_disconnectActionPerformed(evt);
+            }
+        });
+        getContentPane().add(btn_disconnect);
+        btn_disconnect.setBounds(515, 58, 120, 30);
+
+        jLabel4.setText("Thông điệp:");
+        getContentPane().add(jLabel4);
+        jLabel4.setBounds(20, 98, 640, 22);
+
+        txt_message.setColumns(20);
+        txt_message.setLineWrap(true);
+        txt_message.setRows(2);
+
+        jScrollPane1.setViewportView(txt_message);
+
+        getContentPane().add(jScrollPane1);
+        jScrollPane1.setBounds(20, 122, 660, 70);
+
+        btn_send.setText("Send to Server");
+        btn_send.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                btn_sendActionPerformed(evt);
+            }
+        });
+        getContentPane().add(btn_send);
+        btn_send.setBounds(20, 202, 160, 30);
+
+        jLabel5.setText("Nhật ký phía Client:");
+        getContentPane().add(jLabel5);
+        jLabel5.setBounds(20, 242, 640, 22);
+
+        txt_log.setEditable(false);
+        txt_log.setColumns(20);
+        txt_log.setLineWrap(true);
+        txt_log.setRows(2);
+
+        jScrollPane2.setViewportView(txt_log);
+
+        getContentPane().add(jScrollPane2);
+        jScrollPane2.setBounds(20, 266, 660, 130);
+
+        lbl_status.setText("Chưa kết nối.");
+        getContentPane().add(lbl_status);
+        lbl_status.setBounds(20, 408, 660, 24);
+
         pack();
-    }
+    }// </editor-fold>//GEN-END:initComponents
 
-    private void btn_connectActionPerformed(java.awt.event.ActionEvent evt) {
+    private void btn_connectActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btn_connectActionPerformed
         try {
             String host = txt_host.getText().trim();
             int port = Integer.parseInt(txt_port.getText().trim());
@@ -94,9 +139,9 @@ public class frm_socket_Client extends javax.swing.JFrame {
             JOptionPane.showMessageDialog(this, "Không kết nối được (Server đã Start chưa?): " + ex.getMessage(),
                     "Lỗi", JOptionPane.ERROR_MESSAGE);
         }
-    }
+    }//GEN-LAST:event_btn_connectActionPerformed
 
-    private void btn_sendActionPerformed(java.awt.event.ActionEvent evt) {
+    private void btn_sendActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btn_sendActionPerformed
         String message = txt_message.getText();
         if (message.isEmpty()) {
             JOptionPane.showMessageDialog(this, "Hãy nhập thông điệp.");
@@ -110,9 +155,9 @@ public class frm_socket_Client extends javax.swing.JFrame {
             HistoryDao.tryInsert("Client", "SEND", "FAIL");
             JOptionPane.showMessageDialog(this, ex.getMessage(), "Lỗi", JOptionPane.ERROR_MESSAGE);
         }
-    }
+    }//GEN-LAST:event_btn_sendActionPerformed
 
-    private void btn_disconnectActionPerformed(java.awt.event.ActionEvent evt) {
+    private void btn_disconnectActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btn_disconnectActionPerformed
         try {
             channel.close();
         } catch (Exception ex) {
@@ -124,9 +169,17 @@ public class frm_socket_Client extends javax.swing.JFrame {
         btn_send.setEnabled(false);
         btn_disconnect.setEnabled(false);
         lbl_status.setText("Đã ngắt kết nối. " + HistoryDao.tryInsert("Client", "DISCONNECT", "SUCCESS"));
-    }
+    }//GEN-LAST:event_btn_disconnectActionPerformed
 
     public static void main(String[] args) {
         java.awt.EventQueue.invokeLater(() -> new frm_socket_Client().setVisible(true));
     }
+
+    // Variables declaration - do not modify//GEN-BEGIN:variables
+    private javax.swing.JButton btn_connect, btn_disconnect, btn_send;
+    private javax.swing.JLabel jLabel1, jLabel2, jLabel3, jLabel4, jLabel5, lbl_status;
+    private javax.swing.JScrollPane jScrollPane1, jScrollPane2;
+    private javax.swing.JTextArea txt_log, txt_message;
+    private javax.swing.JTextField txt_host, txt_port;
+    // End of variables declaration//GEN-END:variables
 }

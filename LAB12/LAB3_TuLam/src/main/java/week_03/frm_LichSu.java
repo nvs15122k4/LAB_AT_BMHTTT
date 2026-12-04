@@ -3,9 +3,6 @@ package week_03;
 /** Hiện 50 dòng mới nhất của dbo.History trên JTable. */
 public class frm_LichSu extends javax.swing.JFrame {
 
-    private javax.swing.JTable tbl_history;
-    private javax.swing.JButton btn_refresh;
-    private javax.swing.JLabel lbl_status;
 
     public frm_LichSu() {
         initComponents();
@@ -14,33 +11,47 @@ public class frm_LichSu extends javax.swing.JFrame {
         loadData();
     }
 
+    // <editor-fold defaultstate="collapsed" desc="Generated Code">//GEN-BEGIN:initComponents
+    @SuppressWarnings("unchecked")
     private void initComponents() {
+
+        jLabel1 = new javax.swing.JLabel();
+        jScrollPane1 = new javax.swing.JScrollPane();
+        tbl_history = new javax.swing.JTable();
+        btn_refresh = new javax.swing.JButton();
+        lbl_status = new javax.swing.JLabel();
+
         setDefaultCloseOperation(javax.swing.WindowConstants.DISPOSE_ON_CLOSE);
         setTitle("Lịch sử thao tác (SQL Server)");
+        setPreferredSize(new java.awt.Dimension(856, 411));
         getContentPane().setLayout(null);
 
-        javax.swing.JLabel title = new javax.swing.JLabel("LỊCH SỬ THAO TÁC - BẢNG DBO.HISTORY");
-        title.setFont(new java.awt.Font("Dialog", java.awt.Font.BOLD, 18));
-        title.setBounds(20, 12, 800, 34);
-        getContentPane().add(title);
+        jLabel1.setFont(new java.awt.Font("Dialog", 1, 18));
+        jLabel1.setText("LỊCH SỬ THAO TÁC - BẢNG DBO.HISTORY");
+        getContentPane().add(jLabel1);
+        jLabel1.setBounds(20, 12, 800, 34);
 
-        tbl_history = new javax.swing.JTable();
-        javax.swing.JScrollPane sp = new javax.swing.JScrollPane(tbl_history);
-        sp.setBounds(20, 54, 800, 260);
-        getContentPane().add(sp);
 
-        btn_refresh = new javax.swing.JButton("Tải lại");
-        btn_refresh.setBounds(20, 326, 110, 30);
-        btn_refresh.addActionListener(evt -> btn_refreshActionPerformed(evt));
+        jScrollPane1.setViewportView(tbl_history);
+
+        getContentPane().add(jScrollPane1);
+        jScrollPane1.setBounds(20, 54, 800, 260);
+
+        btn_refresh.setText("Tải lại");
+        btn_refresh.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                btn_refreshActionPerformed(evt);
+            }
+        });
         getContentPane().add(btn_refresh);
+        btn_refresh.setBounds(20, 326, 110, 30);
 
-        lbl_status = new javax.swing.JLabel("Đang tải...");
-        lbl_status.setBounds(140, 330, 640, 22);
+        lbl_status.setText("Đang tải...");
         getContentPane().add(lbl_status);
+        lbl_status.setBounds(140, 330, 640, 22);
 
-        getContentPane().setPreferredSize(new java.awt.Dimension(840, 372));
         pack();
-    }
+    }// </editor-fold>//GEN-END:initComponents
 
     /** Đọc 50 dòng mới nhất từ SQL Server và hiện lên JTable. */
     private void loadData() {
@@ -52,11 +63,18 @@ public class frm_LichSu extends javax.swing.JFrame {
         }
     }
 
-    private void btn_refreshActionPerformed(java.awt.event.ActionEvent evt) {
+    private void btn_refreshActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btn_refreshActionPerformed
         loadData();
-    }
+    }//GEN-LAST:event_btn_refreshActionPerformed
 
     public static void main(String[] args) {
         java.awt.EventQueue.invokeLater(() -> new frm_LichSu().setVisible(true));
     }
+
+    // Variables declaration - do not modify//GEN-BEGIN:variables
+    private javax.swing.JButton btn_refresh;
+    private javax.swing.JLabel jLabel1, lbl_status;
+    private javax.swing.JScrollPane jScrollPane1;
+    private javax.swing.JTable tbl_history;
+    // End of variables declaration//GEN-END:variables
 }
