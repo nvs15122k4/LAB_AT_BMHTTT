@@ -14,6 +14,7 @@ Bài thực hành môn An toàn và Bảo mật Hệ thống Thông tin.
 | [LAB6](LAB6/) | Xác thực Active Directory và chính sách truy cập trên pfSense |
 | [LAB7](LAB7/) | Web Protection trên mô hình pfSense + Web Proxy (Squid/E2Guardian/ClamAV) |
 | [LAB8](LAB8/) | Local DNS Attack trên pfSense: DNS Spoofing và Cache Poisoning trong mạng ảo cô lập |
+| [LAB9](LAB9/) | Remote DNS Cache Poisoning (Kaminsky Attack): tách ATTACKER khỏi DNSLAB bằng pfSense, đầu độc resolver qua race Transaction ID |
 
 ## Môi trường thực hành
 
