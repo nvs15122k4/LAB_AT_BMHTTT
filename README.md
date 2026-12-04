@@ -15,6 +15,10 @@ Bài thực hành môn An toàn và Bảo mật Hệ thống Thông tin.
 | [LAB7](LAB7/) | Web Protection trên mô hình pfSense + Web Proxy (Squid/E2Guardian/ClamAV) |
 | [LAB8](LAB8/) | Local DNS Attack trên pfSense: DNS Spoofing và Cache Poisoning trong mạng ảo cô lập |
 | [LAB9](LAB9/) | Remote DNS Cache Poisoning (Kaminsky Attack): tách ATTACKER khỏi DNSLAB bằng pfSense, đầu độc resolver qua race Transaction ID |
+| [LAB10](LAB10/) | Mã hóa đối xứng cổ điển: Java Swing – Maven – SQL Server (đề "LAB 1") |
+| [LAB11](LAB11/) | Mã hóa đối xứng hiện đại: DES, TripleDES, AES, RC4, Twofish (đề "LAB 2") |
+| [LAB12](LAB12/) | Mã hóa khóa công khai: RSA, ECC, RSA + AES, ECDSA (đề "LAB 3") |
+| [LAB13](LAB13/) | Trao đổi khóa Diffie–Hellman và TCP Socket (đề "LAB 4") |
 
 ## Môi trường thực hành
 
