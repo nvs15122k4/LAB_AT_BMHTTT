@@ -7,7 +7,7 @@
 | **Mã lớp** | 11ĐH_THMT |
 | **Ngày thực hành** | 04/12/2026 |
 
-> Bài là lập trình Java Swing/Socket + SQL Server nên **không dựng máy ảo VirtualBox**; dùng JDK 17, Maven và SQL Server 2022 chạy bằng Docker trên máy thật Ubuntu 26.04.1. Phần "chạy bằng hai máy tính" (mục H của đề) **không làm**: Server và Client chạy trên cùng máy qua 127.0.0.1.
+> Bài là lập trình Java Swing/Socket + SQL Server nên **không dựng máy ảo VirtualBox**; dùng JDK 17, Maven và SQL Server 2022 chạy bằng Docker trên máy thật Ubuntu 26.04.1. Mục H (chạy bằng hai máy) làm bằng **hai container Docker trên cùng mạng ảo, mỗi container có IP riêng** (không phải hai máy vật lý/VirtualBox, không có Windows Firewall).
 
 ## Nội dung nộp
 
@@ -51,6 +51,7 @@ java -cp target/classes week_04.socket_Client      # CLI: chạy sau
 | 4.1 DESCS | Alice mã hóa, Bob giải mã đúng; sửa 1 ký tự khóa → thất bại; Save/Open đúng | [b](evidence/02_descs_b_alice_ma_hoa.png), [c](evidence/02_descs_c_bob_giai_ma.png), [d](evidence/02_descs_d_sua_1_ky_tu_khoa.png) |
 | 4.2 CLI | vân tay AES hai bên trùng; bản rõ giải mã đúng từng ký tự | [server](evidence/10_cli_socket_server_output.png), [client](evidence/10_cli_socket_client_output.png) |
 | 4.2 Swing | gửi tiếng Việt có dấu; ngắt rồi kết nối lại → vân tay mới, vẫn nhận đúng; Stop server → Client báo lỗi; mở cổng trùng báo lỗi | [cạnh nhau](evidence/04_server_client_canh_nhau.png), [e](evidence/04_client_e_server_da_dung.png), [f](evidence/04_server_f_cong_dang_bi_chiem.png) |
+| 4.2 Hai máy (mục H) | Server ở 172.18.0.2, Client ở 172.18.0.3 nhập IP Server: vân tay khóa AES trùng (`702535F56196595E`), bản rõ giải mã đúng | [16](evidence/16_hai_may_server_client_qua_mang.png) |
 | MITM | không xác thực: Mallory đọc được bản tin; vân tay Alice ≠ Bob | [11](evidence/11_dh_mitm_va_vi_du_so_nho.png) |
 | SQL | 39 sự kiện (cả FAIL); không dòng nào chứa khóa/bản rõ; `lab4_user` không DELETE được | [05](evidence/05_lichsu.png), [13](evidence/13_sqlcmd_03_Kiem_Tra.png), [14](evidence/14_sqlcmd_thong_ke_va_khong_luu_bi_mat.png), [15](evidence/15_sqlcmd_lab4_user_bi_tu_choi_DELETE.png) |
 | Menu | 7 nút mở 7 form (8 cửa sổ kể cả menu) | [06](evidence/06_menu_toan_man_hinh.png) |
