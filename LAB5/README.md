@@ -27,7 +27,7 @@
 1. Kiểm tra chồng lấn: Wi-Fi 192.168.1.0/24 không trùng 10.0.0.0/8 / 172.16.0.0/16. Tạo `/etc/vbox/networks.conf` để cho phép Host-Only 10.0.0.0/8, `vboxnet1` = 10.0.0.100/8.
 2. Tải `.iso.gz` từ mirror Netgate, `sha256sum -c SHA256SUMS.txt` → OK, giải nén, gắn ISO. Cài pfSense (ZFS), tháo ISO.
 3. Console: gán WAN em0 / LAN em1 / OPT1 em2, LAN 10.0.0.1/8 không DHCP. WebGUI `https://10.0.0.1` → Setup Wizard.
-4. DC01: `VBoxManage unattended install` Windows Server 2025, script `dc-1-ip-promote.ps1` (IP, AD DS, forest vietnam.local), forwarder 8.8.8.8.
+4. DC01: `VBoxManage unattended install` Windows Server 2025, cấu hình (IP, AD DS, forest vietnam.local), forwarder 8.8.8.8.
 5. pfSense: OPT1 = DMZ 172.16.0.1/16 → Outbound NAT Hybrid → disable Default allow LAN, Reset States, rule nền tảng → Tình huống 1–5 → Backup config.
 
 Chi tiết từng bước, ảnh và phân tích: xem báo cáo Word (trình bày theo bố cục tài liệu pfSense Firewall Configuration v6 của giảng viên).
@@ -80,7 +80,6 @@ LAB5/
 ├── README.md
 ├── 11DH_THMT-Lab5_1150080072-NguyenVanSang.docx
 ├── config-pfSense-LAB5.lab5.local-20261018220723.xml
-├── scripts/                     # script đã dùng (VBoxManage/PowerShell/Playwright)
 ├── evidence_sha256.csv          # SHA-256 mọi tệp trong LAB5/ (trừ chính nó)
 └── evidence/
     └── screenshots/             # ảnh màn hình VM, WebGUI pfSense, terminal máy thật

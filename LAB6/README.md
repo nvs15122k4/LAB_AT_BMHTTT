@@ -26,8 +26,8 @@
 
 1. Mạng: NAT Network `LAB6-WAN` 192.168.250.0/24 (DHCP), `vboxnet0` 192.168.56.1/24 tắt DHCP, Internal `lab6-lan`, `lab6-dmz`.
 2. pfSense-LAB6: 4 card (LAB6-WAN, vboxnet0, lab6-lan, lab6-dmz); gán em0/em2/em1/em3; rule MGMT; Setup Wizard; tắt DHCP.
-3. DC01: `dc01-1-ip-promote.ps1`, `dc01-2-users.ps1`; tắt `LDAPServerEnforceIntegrity` (chỉ trong lab) để pfSense bind LDAP TCP/389.
-4. Client-A/B: linked clone LAB3-Win11, `client-setup.ps1 -Role A|B`. DMZ-WEB: `dmz-setup.sh phase1`, tự gõ lệnh Hình 4, `phase2`, `check`.
+3. DC01: tắt `LDAPServerEnforceIntegrity` (chỉ trong lab) để pfSense bind LDAP TCP/389.
+4. Client-A/B: linked clone LAB3-Win11. DMZ-WEB: tự gõ lệnh Hình 4.
 5. pfSense: LDAP `LAB6-AD` → Captive Portal `LAB6_USERS` → 8 Alias → 3 Schedule → Kịch bản 1–7 → ruleset P1–P7 → Backup config.
 
 Chi tiết từng bước, ảnh và phân tích: xem báo cáo Word (trình bày theo bố cục `LAB6_pfSense_AD_Access_Policies_2026.pdf`).
@@ -73,7 +73,7 @@ Chi tiết từng bước, ảnh và phân tích: xem báo cáo Word (trình bà
 | 3 | MGMT (OPT1) chưa có rule nên WebGUI `https://192.168.56.254` bị chặn | Interface OPT1 mới tạo mặc định chặn mọi lưu lượng vào | Tạm `pfctl -d`, tạo 2 rule OPT1 `MGMT - admin WebGUI` (TCP 443) và `MGMT - ping` nguồn 192.168.56.1, Apply (Anh03c) |
 | 4 | Diagnostics → Authentication: sv_a, sv_b *Authentication failed*; log *Could not bind to LDAP server LAB6-AD* (Hình I.2) | Mật khẩu bind đúng (bind Negotiate thành công) nhưng simple bind TCP/389 bị DC trả *Strong authentication is required*: Windows Server 2025 mặc định bắt buộc LDAP signing trên DC mới | Trong lab cô lập (đề cho phép TCP/389): đặt `LDAPServerEnforceIntegrity = 0` tại `HKLM\SYSTEM\CurrentControlSet\Services\NTDS\Parameters` trên DC01 → simple bind OK → sv_a/sv_b thành công. Triển khai thật phải dùng LDAPS/STARTTLS với CA của AD |
 | 5 | Kịch bản 3 lần đầu: Client-B trong TEST_NOW vẫn **BLOCK** SOCIAL_SITE (Hình I.3) | Thứ tự rule sai: `KB3 - Block B -> SOCIAL` nằm **trên** `KB3 - Pass … TEST_NOW` nên gói khớp Block trước (first-match) | Kéo-thả lại thứ tự (Pass có schedule ngay trên Block) → Save → Apply → Reset States → SOCIAL_SITE ALLOW (Anh34) |
-| 6 | DMZ-WEB không tải được script qua NAT: `wget http://10.0.3.2:8000` → *Network is unreachable* | VirtualBox 7 mặc định không cho máy ảo NAT truy cập `localhost` của host | Chạy HTTP server tạm trên IP vboxnet0 `192.168.56.1` để tải script, tải xong tắt ngay |
+| 6 | DMZ-WEB không tải được file cài đặt qua NAT: `wget http://10.0.3.2:8000` → *Network is unreachable* | VirtualBox 7 mặc định không cho máy ảo NAT truy cập `localhost` của host | Chạy HTTP server tạm trên IP vboxnet0 `192.168.56.1` để tải file, tải xong tắt ngay |
 | 7 | pfSense sau khi khởi động lại hiển thị giờ lệch 7 tiếng (log `Oct 18 23:58` khi thực tế ~17:00) | VirtualBox cấp RTC theo giờ địa phương, FreeBSD hiểu RTC là UTC | NTP của pfSense tự đồng bộ lại sau vài phút; kiểm tra Dashboard (+07) trước khi làm Schedule |
 
 ## Cấu trúc thư mục

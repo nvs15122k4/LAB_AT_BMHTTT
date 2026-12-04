@@ -30,19 +30,6 @@ Luồng web: Client → E2Guardian `10.6.0.30:8080` → Squid `127.0.0.1:3128` �
 | LAB7-DMZ-WEB | Ubuntu Server 24.04.5 + Nginx 1.24 — `172.16.6.10`, 13 vhost `*.lab7.test` |
 | LAB7-WEB-PROXY | Ubuntu Server 24.04.5 — Squid 6.14, E2Guardian 5.3.5, ClamAV 1.5.4 — `10.6.0.30` |
 
-## Scripts
-
-| File | Chạy trên | Nội dung |
-|---|---|---|
-| `scripts/dc01-setup.ps1` | DC01 | IP tĩnh, AD DS + DNS, forest lab6.test |
-| `scripts/dc01-dns.ps1` | DC01 | Forwarder 10.6.0.1 + Add-LAB7-DNS.ps1 (13 bản ghi A) |
-| `scripts/client-setup.ps1` | Client-A/B | IP tĩnh, DNS DC01 |
-| `scripts/dmz-setup.sh` | DMZ-WEB | IP 172.16.6.10 + setup_lab7_dmz_web.sh của đề |
-| `scripts/proxy-net.sh` | WEB-PROXY | IP 10.6.0.30, GW 10.6.0.1, DNS 10.6.0.10 |
-| `scripts/proxy-config.sh` | WEB-PROXY | Squid localhost:3128 + size 100 MB, E2Guardian :8080, ClamAV, bypass 300, list policy, trang block |
-| `scripts/lab7_block.html` | WEB-PROXY | Trang block/warning tùy biến LAB 7 |
-| `scripts/proxy-test.sh` | WEB-PROXY | Kiểm thử 10 kịch bản qua proxy |
-
 ## Các phần đã thực hiện và kết quả
 
 | Phần | Kết quả | Ghi chú | Bằng chứng |
