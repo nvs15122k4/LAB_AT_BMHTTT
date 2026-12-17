@@ -1,0 +1,18 @@
+2026-12-17 12:59:53,616 Sample 1 | CPU: 2.3% | Memory: 37.6% | Disk: 53.1% | Network: sent=914195 recv=23727291
+2026-12-17 12:59:53,673   PID/Name: 3212 / MsMpEng.exe (RAM 5.0%)
+2026-12-17 12:59:53,673   PID/Name: 7728 / msedgewebview2.exe (RAM 3.1%)
+2026-12-17 12:59:53,673   PID/Name: 4924 / explorer.exe (RAM 3.0%)
+2026-12-17 12:59:53,673   PID/Name: 5820 / StartMenuExperienceHost.exe (RAM 2.1%)
+2026-12-17 12:59:53,673   PID/Name: 5864 / SearchHost.exe (RAM 1.9%)
+2026-12-17 13:00:04,678 Sample 2 | CPU: 0.4% | Memory: 37.6% | Disk: 53.1% | Network: sent=914195 recv=23727291
+2026-12-17 13:00:04,725   PID/Name: 3212 / MsMpEng.exe (RAM 4.9%)
+2026-12-17 13:00:04,726   PID/Name: 7728 / msedgewebview2.exe (RAM 3.1%)
+2026-12-17 13:00:04,726   PID/Name: 4924 / explorer.exe (RAM 3.0%)
+2026-12-17 13:00:04,726   PID/Name: 5820 / StartMenuExperienceHost.exe (RAM 2.1%)
+2026-12-17 13:00:04,726   PID/Name: 5864 / SearchHost.exe (RAM 1.9%)
+2026-12-17 13:00:15,730 Sample 3 | CPU: 0.4% | Memory: 37.6% | Disk: 53.1% | Network: sent=914195 recv=23727291
+2026-12-17 13:00:15,779   PID/Name: 3212 / MsMpEng.exe (RAM 4.9%)
+2026-12-17 13:00:15,779   PID/Name: 7728 / msedgewebview2.exe (RAM 3.1%)
+2026-12-17 13:00:15,779   PID/Name: 4924 / explorer.exe (RAM 3.0%)
+2026-12-17 13:00:15,779   PID/Name: 5820 / StartMenuExperienceHost.exe (RAM 2.1%)
+2026-12-17 13:00:15,779   PID/Name: 5864 / SearchHost.exe (RAM 1.9%)

@@ -19,6 +19,8 @@ Bài thực hành môn An toàn và Bảo mật Hệ thống Thông tin.
 | [LAB11](LAB11/) | Mã hóa đối xứng hiện đại: DES, TripleDES, AES, RC4, Twofish (đề "LAB 2") |
 | [LAB12](LAB12/) | Mã hóa khóa công khai: RSA, ECC, RSA + AES, ECDSA (đề "LAB 3") |
 | [LAB13](LAB13/) | Trao đổi khóa Diffie–Hellman và TCP Socket (đề "LAB 4") |
+| [LAB14](LAB14/) | Hàm băm MD5/SHA, toàn vẹn tệp, chứng chỉ X.509, BCrypt: Java Swing – Maven – SQL Server, chạy trong máy ảo Windows 11 (đề "LAB 5") |
+| [LAB15](LAB15/) | An toàn mạng và giám sát hệ thống bằng Python: web server, ARP, TCP loopback, cổng, ICMP, giám sát, Tkinter, trong máy ảo Windows 11 (đề "LAB 6") |
 
 ## Môi trường thực hành
 
