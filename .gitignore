@@ -6,3 +6,6 @@
 eicar*
 ~$*
 .DS_Store
+
+.claude/
+.instance/
