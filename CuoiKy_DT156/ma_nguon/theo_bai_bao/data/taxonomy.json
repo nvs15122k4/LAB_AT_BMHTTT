@@ -1,0 +1,24 @@
+{
+  "_source": "Table 2 (trang 7), Table B1 (trang 18), Fig. 5 (trang 13). Chep tu hinh trong PDF.",
+  "_features": {
+    "cost": "$ = re, $$ = dat, $-$$ = tuy",
+    "fit": "E = hoc la muc tieu chinh, B = hoc la san pham phu cua viec khac",
+    "expert": "true = nguon co chuyen mon cao",
+    "sdlc": "true = nam trong cong viec phat trien (SDLC)",
+    "external": "true = kien thuc den tu ngoai cong ty"
+  },
+  "activities": [
+    {"id": "mandatory_training", "name": "Attending mandatory training",           "type": "Formal",      "initiator": "Employer",           "cost": "$$",   "fit": "E", "expert": true,  "sdlc": false, "external": false, "pink_box": false, "b1": ["P1", "P2", "P5"]},
+    {"id": "in_context_support", "name": "Receiving in-context support",           "type": "Semi-formal", "initiator": "Employer",           "cost": "$",    "fit": "B", "expert": true,  "sdlc": true,  "external": false, "pink_box": true,  "b1": ["P1", "P4", "P6", "P7", "P9", "P10"]},
+    {"id": "code_review",        "name": "Using CR as a learning tool",            "type": "Semi-formal", "initiator": "Employer",           "cost": "$",    "fit": "B", "expert": false, "sdlc": true,  "external": false, "pink_box": true,  "b1": ["P1", "P4", "P6", "P9"]},
+    {"id": "mediated_social",    "name": "Participating in mediated social contact opportunities", "type": "Informal", "initiator": "Employer", "cost": "$", "fit": "B", "expert": false, "sdlc": true, "external": false, "pink_box": true, "b1": ["P2", "P6", "P7", "P9", "P11", "P10", "P11"]},
+    {"id": "employer_talks",     "name": "Attending employer-sponsored talks",     "type": "Formal",      "initiator": "Employer & Developer", "cost": "$",  "fit": "E", "expert": true,  "sdlc": false, "external": false, "pink_box": false, "b1": ["P2", "P3"]},
+    {"id": "optional_material",  "name": "Referring to optional material",         "type": "Formal",      "initiator": "Employer & Developer", "cost": "$",  "fit": "E", "expert": true,  "sdlc": false, "external": false, "pink_box": false, "b1": ["P1", "P3", "P9"]},
+    {"id": "conferences",        "name": "Attending conferences",                  "type": "Semi-formal", "initiator": "Employer & Developer", "cost": "$-$$", "fit": "E", "expert": true, "sdlc": false, "external": true, "pink_box": false, "b1": ["P2", "P3", "P5", "P9"]},
+    {"id": "collaborating",      "name": "Collaborating in the workplace",         "type": "Informal",    "initiator": "Employer & Developer", "cost": "$",  "fit": "B", "expert": false, "sdlc": true,  "external": false, "pink_box": true,  "b1": ["P1", "P2", "P3", "P5", "P6", "P7", "P9"]},
+    {"id": "taking_courses",     "name": "Taking courses",                         "type": "Formal",      "initiator": "Developer",          "cost": "$-$$", "fit": "E", "expert": true,  "sdlc": false, "external": true,  "pink_box": false, "b1": ["P4", "P6", "P9"]},
+    {"id": "searching_online",   "name": "Searching online",                       "type": "Semi-formal", "initiator": "Developer",          "cost": "$",    "fit": "B", "expert": false, "sdlc": true,  "external": true,  "pink_box": false, "b1": ["P3", "P8", "P9"]},
+    {"id": "reading_websites",   "name": "Reading information and discussion websites", "type": "Semi-formal", "initiator": "Developer",     "cost": "$",    "fit": "E", "expert": false, "sdlc": false, "external": true,  "pink_box": false, "b1": ["P4", "P7", "P9", "P10"]},
+    {"id": "seeking_help",       "name": "Seeking help",                           "type": "Informal",    "initiator": "Developer",          "cost": "$",    "fit": "B", "expert": false, "sdlc": true,  "external": false, "pink_box": true,  "b1": ["P1", "P2", "P4", "P7", "P8", "P9", "P10"]}
+  ]
+}

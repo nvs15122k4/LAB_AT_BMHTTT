@@ -22,6 +22,10 @@ Bài thực hành môn An toàn và Bảo mật Hệ thống Thông tin.
 | [LAB14](LAB14/) | Hàm băm MD5/SHA, toàn vẹn tệp, chứng chỉ X.509, BCrypt: Java Swing – Maven – SQL Server, chạy trong máy ảo Windows 11 (đề "LAB 5") |
 | [LAB15](LAB15/) | An toàn mạng và giám sát hệ thống bằng Python: web server, ARP, TCP loopback, cổng, ICMP, giám sát, Tkinter, trong máy ảo Windows 11 (đề "LAB 6") |
 
+## Báo cáo cuối kỳ (DT156)
+
+[CuoiKy_DT156](CuoiKy_DT156/): mã nguồn thí nghiệm, hình và bảng của báo cáo "Kiến thức và động lực bảo mật của lập trình viên: tái lập bài báo và đánh giá công bằng".
+
 ## Môi trường thực hành
 
 Em **không dùng hệ điều hành Windows** trên máy thật. Máy thật chạy **Ubuntu 26.04.1 LTS** với **Oracle VirtualBox 7.2.18**

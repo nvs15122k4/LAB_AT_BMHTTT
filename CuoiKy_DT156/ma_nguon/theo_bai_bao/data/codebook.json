@@ -1,0 +1,52 @@
+{
+  "_source": "Ma + mo ta + nhom SDT lay tu Table C1 (trang 18-19) va Fig. 4. Ma hoat dong hoc lay tu Table 2.",
+  "_keywords_note": "Tu khoa la phan THEM CUA DEMO (bai bao ma hoa bang tay trong Atlas.ti, khong co tu khoa). CANH BAO: nhieu tu khoa trung voi trich dan dung de danh gia (ro ri, 65/108; xem ../danh_gia_cong_bang), nen kappa tinh tu bo nay bi lac quan qua muc.",
+  "sdt_order": ["Amotivation - Felt lack of competence", "Amotivation - Lack of interest, relevance, value", "Amotivation - Defiance/Resistance to influence", "Extrinsic - External", "Extrinsic - Introjected", "Extrinsic - Identified", "Extrinsic - Integrated", "Intrinsic"],
+  "sdt_block": {
+    "Amotivation - Felt lack of competence": "Amotivation (cam)",
+    "Amotivation - Lack of interest, relevance, value": "Amotivation (cam)",
+    "Amotivation - Defiance/Resistance to influence": "Amotivation (cam)",
+    "Extrinsic - External": "Dong luc tu ben ngoai (vang)",
+    "Extrinsic - Introjected": "Dong luc tu ben ngoai (vang)",
+    "Extrinsic - Identified": "Dong luc noi hoa (xanh nhat)",
+    "Extrinsic - Integrated": "Dong luc noi hoa (xanh nhat)",
+    "Intrinsic": "Dong luc noi tai (xanh dam)"
+  },
+  "motivation_codes": [
+    {"id": "lack_of_resources",         "name": "Lack of resources",          "sdt": "Amotivation - Felt lack of competence",            "desc": "The shortage in resources, e.g. budget and human power, needed to perform security tasks", "kw": ["manpower", "resources", "budget", "people-power", "don't have"]},
+    {"id": "lack_of_support",           "name": "Lack of support",            "sdt": "Amotivation - Felt lack of competence",            "desc": "The inadequate security tools and processes, or the lack thereof", "kw": ["formal process", "tool", "process"]},
+    {"id": "not_my_responsibility",     "name": "Not my responsibility",      "sdt": "Amotivation - Lack of interest, relevance, value", "desc": "Security is not part of my duties", "kw": ["not part of", "day to day", "don't care"]},
+    {"id": "handled_elsewhere",         "name": "Security is handled elsewhere", "sdt": "Amotivation - Lack of interest, relevance, value", "desc": "Security is another entity's responsibility", "kw": ["someone else", "another team", "other team"]},
+    {"id": "induced_passiveness",       "name": "Induced passiveness",        "sdt": "Amotivation - Lack of interest, relevance, value", "desc": "The surrounding environment causes passiveness toward security", "kw": ["trust them", "certainly not going to"]},
+    {"id": "no_perceived_loss",         "name": "No perceived loss",          "sdt": "Amotivation - Lack of interest, relevance, value", "desc": "The lack of competition, expected repercussions, and loss", "kw": ["blame", "blamed", "repercussion"]},
+    {"id": "no_perceived_risk",         "name": "No perceived risk",          "sdt": "Amotivation - Lack of interest, relevance, value", "desc": "The company or application type is perceived as not a valuable target for attacks", "kw": ["small company", "nobody will", "target", "attack"]},
+    {"id": "competing_priorities",      "name": "Competing priorities",       "sdt": "Amotivation - Lack of interest, relevance, value", "desc": "Other tasks compete for resources and are prioritized over security", "kw": ["priorities", "everything else", "haven't been able"]},
+    {"id": "inflexibility",             "name": "Inflexibility",              "sdt": "Amotivation - Defiance/Resistance to influence",    "desc": "The resistance to new technology and being set in one's way", "kw": ["framework", "didn't like", "own way", "self-absorbed"]},
+    {"id": "audit_fear",                "name": "Audit fear",                 "sdt": "Extrinsic - External",     "desc": "The presence of an overseeing and supervising entity", "kw": ["audit", "auditors", "compliance", "certification"]},
+    {"id": "business_loss",             "name": "Business loss",              "sdt": "Extrinsic - External",     "desc": "Losses that a business can incur, e.g. losing customers, due to security issues", "kw": ["customer", "lose these", "market"]},
+    {"id": "pressure",                  "name": "Pressure",                   "sdt": "Extrinsic - External",     "desc": "Continuous pressure by superiors", "kw": ["in trouble", "at your back", "as soon as possible"]},
+    {"id": "career_advancement",        "name": "Career advancement",         "sdt": "Extrinsic - External",     "desc": "Software security efforts and knowledge move employees up in the hierarchy", "kw": ["promotion", "move up", "employment bands"]},
+    {"id": "prestige",                  "name": "Prestige",                   "sdt": "Extrinsic - Introjected",  "desc": "Acknowledgement and preserving self-image", "kw": ["badge", "certified", "good feeling"]},
+    {"id": "understanding_implications","name": "Understanding the implications", "sdt": "Extrinsic - Identified", "desc": "Recognizing and understanding the potential implications of ignoring security", "kw": ["implications", "catastrophic", "changes your focus"]},
+    {"id": "company_reputation",        "name": "Company reputation",         "sdt": "Extrinsic - Identified",   "desc": "The company and its employees care about their reputation and how customers perceive the company", "kw": ["reputation", "logo", "perceive"]},
+    {"id": "shared_responsibility",     "name": "Shared responsibility",      "sdt": "Extrinsic - Identified",   "desc": "The responsibility of software security is shared among different teams within the project team", "kw": ["shared", "team effort"]},
+    {"id": "induced_initiative",        "name": "Induced initiative",         "sdt": "Extrinsic - Identified",   "desc": "Opportunities may exist that lead developers to take the software security initiative", "kw": ["colleagues", "worth spending time"]},
+    {"id": "professional_responsibility","name": "Professional responsibility","sdt": "Extrinsic - Integrated",  "desc": "Feeling responsible as a professional", "kw": ["hesitate to release", "professional", "responsible as"]},
+    {"id": "concern_for_users",         "name": "Concern for users",          "sdt": "Extrinsic - Integrated",   "desc": "Caring about users' privacy and security", "kw": ["end users", "privacy", "users"]},
+    {"id": "self_improvement",          "name": "Self-improvement",           "sdt": "Intrinsic",                "desc": "The interest in, and self-satisfaction from, improving one's implementation", "kw": ["challenge", "myself", "nobody will give me a comment"]}
+  ],
+  "activity_keywords": {
+    "mandatory_training": ["mandatory", "training", "required"],
+    "in_context_support": ["junior", "senior", "guide them", "step by step", "council", "consult"],
+    "code_review": ["review", "reviewer"],
+    "mediated_social": ["sit", "close together", "meeting", "does anyone know"],
+    "employer_talks": ["talk", "invited", "presentation"],
+    "optional_material": ["slideshow", "videos", "seminars", "courses taught by colleagues"],
+    "conferences": ["conference", "pay for us to go"],
+    "collaborating": ["testers", "tester", "bug", "correct behaviour"],
+    "taking_courses": ["taking courses", "course", "degree"],
+    "searching_online": ["google", "search", "look it up", "online"],
+    "reading_websites": ["blogs", "websites", "cve", "follow"],
+    "seeking_help": ["ask", "advice", "asking for help", "help"]
+  }
+}

@@ -1,0 +1,1006 @@
+{
+ "n": 38,
+ "n_labels": 33,
+ "n_labels_used": 32,
+ "seed": 42,
+ "leak": {
+  "total": 108,
+  "leaked": 65,
+  "items": [
+   [
+    "lack_of_resources",
+    "manpower"
+   ],
+   [
+    "lack_of_resources",
+    "don't have"
+   ],
+   [
+    "lack_of_support",
+    "formal process"
+   ],
+   [
+    "not_my_responsibility",
+    "day to day"
+   ],
+   [
+    "not_my_responsibility",
+    "don't care"
+   ],
+   [
+    "handled_elsewhere",
+    "someone else"
+   ],
+   [
+    "induced_passiveness",
+    "trust them"
+   ],
+   [
+    "induced_passiveness",
+    "certainly not going to"
+   ],
+   [
+    "no_perceived_loss",
+    "blame"
+   ],
+   [
+    "no_perceived_loss",
+    "blamed"
+   ],
+   [
+    "no_perceived_risk",
+    "small company"
+   ],
+   [
+    "no_perceived_risk",
+    "nobody will"
+   ],
+   [
+    "competing_priorities",
+    "everything else"
+   ],
+   [
+    "competing_priorities",
+    "haven't been able"
+   ],
+   [
+    "inflexibility",
+    "framework"
+   ],
+   [
+    "inflexibility",
+    "didn't like"
+   ],
+   [
+    "audit_fear",
+    "auditors"
+   ],
+   [
+    "audit_fear",
+    "compliance"
+   ],
+   [
+    "audit_fear",
+    "certification"
+   ],
+   [
+    "business_loss",
+    "lose these"
+   ],
+   [
+    "pressure",
+    "in trouble"
+   ],
+   [
+    "pressure",
+    "at your back"
+   ],
+   [
+    "pressure",
+    "as soon as possible"
+   ],
+   [
+    "career_advancement",
+    "promotion"
+   ],
+   [
+    "career_advancement",
+    "move up"
+   ],
+   [
+    "career_advancement",
+    "employment bands"
+   ],
+   [
+    "prestige",
+    "badge"
+   ],
+   [
+    "prestige",
+    "certified"
+   ],
+   [
+    "prestige",
+    "good feeling"
+   ],
+   [
+    "understanding_implications",
+    "catastrophic"
+   ],
+   [
+    "understanding_implications",
+    "changes your focus"
+   ],
+   [
+    "company_reputation",
+    "logo"
+   ],
+   [
+    "shared_responsibility",
+    "team effort"
+   ],
+   [
+    "induced_initiative",
+    "colleagues"
+   ],
+   [
+    "induced_initiative",
+    "worth spending time"
+   ],
+   [
+    "professional_responsibility",
+    "hesitate to release"
+   ],
+   [
+    "concern_for_users",
+    "end users"
+   ],
+   [
+    "self_improvement",
+    "challenge"
+   ],
+   [
+    "self_improvement",
+    "myself"
+   ],
+   [
+    "self_improvement",
+    "nobody will give me a comment"
+   ],
+   [
+    "in_context_support",
+    "junior"
+   ],
+   [
+    "in_context_support",
+    "guide them"
+   ],
+   [
+    "in_context_support",
+    "step by step"
+   ],
+   [
+    "code_review",
+    "review"
+   ],
+   [
+    "code_review",
+    "reviewer"
+   ],
+   [
+    "mediated_social",
+    "sit"
+   ],
+   [
+    "mediated_social",
+    "close together"
+   ],
+   [
+    "mediated_social",
+    "does anyone know"
+   ],
+   [
+    "optional_material",
+    "slideshow"
+   ],
+   [
+    "optional_material",
+    "videos"
+   ],
+   [
+    "optional_material",
+    "seminars"
+   ],
+   [
+    "optional_material",
+    "courses taught by colleagues"
+   ],
+   [
+    "conferences",
+    "pay for us to go"
+   ],
+   [
+    "collaborating",
+    "testers"
+   ],
+   [
+    "collaborating",
+    "tester"
+   ],
+   [
+    "collaborating",
+    "bug"
+   ],
+   [
+    "collaborating",
+    "correct behaviour"
+   ],
+   [
+    "searching_online",
+    "google"
+   ],
+   [
+    "searching_online",
+    "look it up"
+   ],
+   [
+    "reading_websites",
+    "blogs"
+   ],
+   [
+    "reading_websites",
+    "cve"
+   ],
+   [
+    "reading_websites",
+    "follow"
+   ],
+   [
+    "seeking_help",
+    "ask"
+   ],
+   [
+    "seeking_help",
+    "advice"
+   ],
+   [
+    "seeking_help",
+    "asking for help"
+   ]
+  ]
+ },
+ "lengths": {
+  "min": 17,
+  "median": 39.5,
+  "max": 71,
+  "all": [
+   46,
+   18,
+   45,
+   35,
+   21,
+   28,
+   17,
+   42,
+   30,
+   36,
+   54,
+   49,
+   71,
+   28,
+   28,
+   47,
+   39,
+   51,
+   44,
+   39,
+   42,
+   20,
+   38,
+   32,
+   46,
+   43,
+   33,
+   42,
+   44,
+   54,
+   40,
+   34,
+   34,
+   39,
+   30,
+   48,
+   40,
+   47
+  ]
+ },
+ "groups": {
+  "Mất động lực": 11,
+  "Bên ngoài": 6,
+  "Nội hóa": 7,
+  "Hoạt động học": 14
+ },
+ "methods": {
+  "B1 Ngẫu nhiên": {
+   "correct": 2,
+   "top1": 0.05263157894736842,
+   "top1_ci": [
+    0.0,
+    0.13157894736842105
+   ],
+   "top3": 0.13157894736842105,
+   "mrr": 0.14779573670444585,
+   "kappa": 0.020758768790264847,
+   "group_acc": 0.34210526315789475,
+   "group_f1": 0.2954545454545454,
+   "confusion": [
+    [
+     7,
+     2,
+     0,
+     2
+    ],
+    [
+     1,
+     1,
+     2,
+     2
+    ],
+    [
+     2,
+     0,
+     1,
+     4
+    ],
+    [
+     5,
+     2,
+     3,
+     4
+    ]
+   ],
+   "subsets": {
+    "Bảng C1": [
+     0,
+     16
+    ],
+    "Động lực trong thân bài": [
+     0,
+     8
+    ],
+    "Hoạt động học": [
+     2,
+     14
+    ]
+   }
+  },
+  "B2 Jaccard": {
+   "correct": 7,
+   "top1": 0.18421052631578946,
+   "top1_ci": [
+    0.07894736842105263,
+    0.3157894736842105
+   ],
+   "top3": 0.34210526315789475,
+   "mrr": 0.3124389534309192,
+   "kappa": 0.15977175463623394,
+   "group_acc": 0.2631578947368421,
+   "group_f1": 0.2717074592074592,
+   "confusion": [
+    [
+     3,
+     1,
+     7,
+     0
+    ],
+    [
+     1,
+     2,
+     3,
+     0
+    ],
+    [
+     3,
+     1,
+     3,
+     0
+    ],
+    [
+     4,
+     2,
+     6,
+     2
+    ]
+   ],
+   "subsets": {
+    "Bảng C1": [
+     3,
+     16
+    ],
+    "Động lực trong thân bài": [
+     3,
+     8
+    ],
+    "Hoạt động học": [
+     1,
+     14
+    ]
+   }
+  },
+  "B3 TF-IDF từ": {
+   "correct": 10,
+   "top1": 0.2631578947368421,
+   "top1_ci": [
+    0.13157894736842105,
+    0.42105263157894735
+   ],
+   "top3": 0.42105263157894735,
+   "mrr": 0.3860511655887604,
+   "kappa": 0.24270462633451953,
+   "group_acc": 0.5263157894736842,
+   "group_f1": 0.42613636363636365,
+   "confusion": [
+    [
+     7,
+     0,
+     4,
+     0
+    ],
+    [
+     2,
+     0,
+     3,
+     1
+    ],
+    [
+     1,
+     0,
+     5,
+     1
+    ],
+    [
+     3,
+     0,
+     3,
+     8
+    ]
+   ],
+   "subsets": {
+    "Bảng C1": [
+     3,
+     16
+    ],
+    "Động lực trong thân bài": [
+     2,
+     8
+    ],
+    "Hoạt động học": [
+     5,
+     14
+    ]
+   }
+  },
+  "B4 TF-IDF ký tự": {
+   "correct": 14,
+   "top1": 0.3684210526315789,
+   "top1_ci": [
+    0.21052631578947367,
+    0.5263157894736842
+   ],
+   "top3": 0.5263157894736842,
+   "mrr": 0.48831799027425965,
+   "kappa": 0.3504273504273504,
+   "group_acc": 0.5526315789473685,
+   "group_f1": 0.5398928556823294,
+   "confusion": [
+    [
+     5,
+     1,
+     5,
+     0
+    ],
+    [
+     1,
+     2,
+     3,
+     0
+    ],
+    [
+     1,
+     0,
+     6,
+     0
+    ],
+    [
+     1,
+     0,
+     5,
+     8
+    ]
+   ],
+   "subsets": {
+    "Bảng C1": [
+     6,
+     16
+    ],
+    "Động lực trong thân bài": [
+     2,
+     8
+    ],
+    "Hoạt động học": [
+     6,
+     14
+    ]
+   }
+  },
+  "B5 BM25": {
+   "correct": 9,
+   "top1": 0.23684210526315788,
+   "top1_ci": [
+    0.10526315789473684,
+    0.3684210526315789
+   ],
+   "top3": 0.39473684210526316,
+   "mrr": 0.36983448752997705,
+   "kappa": 0.21565836298932384,
+   "group_acc": 0.47368421052631576,
+   "group_f1": 0.38233201581027665,
+   "confusion": [
+    [
+     5,
+     0,
+     5,
+     1
+    ],
+    [
+     2,
+     0,
+     3,
+     1
+    ],
+    [
+     1,
+     0,
+     5,
+     1
+    ],
+    [
+     3,
+     0,
+     3,
+     8
+    ]
+   ],
+   "subsets": {
+    "Bảng C1": [
+     3,
+     16
+    ],
+    "Động lực trong thân bài": [
+     1,
+     8
+    ],
+    "Hoạt động học": [
+     5,
+     14
+    ]
+   }
+  },
+  "B6 MiniLM": {
+   "correct": 13,
+   "top1": 0.34210526315789475,
+   "top1_ci": [
+    0.21052631578947367,
+    0.5
+   ],
+   "top3": 0.42105263157894735,
+   "mrr": 0.4309511942735627,
+   "kappa": 0.3219129193433262,
+   "group_acc": 0.5526315789473685,
+   "group_f1": 0.5366666666666666,
+   "confusion": [
+    [
+     6,
+     0,
+     5,
+     0
+    ],
+    [
+     1,
+     2,
+     3,
+     0
+    ],
+    [
+     1,
+     0,
+     6,
+     0
+    ],
+    [
+     1,
+     2,
+     4,
+     7
+    ]
+   ],
+   "subsets": {
+    "Bảng C1": [
+     5,
+     16
+    ],
+    "Động lực trong thân bài": [
+     2,
+     8
+    ],
+    "Hoạt động học": [
+     6,
+     14
+    ]
+   }
+  },
+  "B7 BGE-small": {
+   "correct": 14,
+   "top1": 0.3684210526315789,
+   "top1_ci": [
+    0.21052631578947367,
+    0.5263157894736842
+   ],
+   "top3": 0.4473684210526316,
+   "mrr": 0.4482870280977298,
+   "kappa": 0.3467048710601719,
+   "group_acc": 0.631578947368421,
+   "group_f1": 0.5873188405797101,
+   "confusion": [
+    [
+     10,
+     0,
+     1,
+     0
+    ],
+    [
+     3,
+     2,
+     1,
+     0
+    ],
+    [
+     4,
+     0,
+     3,
+     0
+    ],
+    [
+     2,
+     0,
+     3,
+     9
+    ]
+   ],
+   "subsets": {
+    "Bảng C1": [
+     3,
+     16
+    ],
+    "Động lực trong thân bài": [
+     4,
+     8
+    ],
+    "Hoạt động học": [
+     7,
+     14
+    ]
+   }
+  },
+  "ĐX Kết hợp hạng": {
+   "correct": 17,
+   "top1": 0.4473684210526316,
+   "top1_ci": [
+    0.2894736842105263,
+    0.6052631578947368
+   ],
+   "top3": 0.5,
+   "mrr": 0.5151004031702545,
+   "kappa": 0.43000000000000005,
+   "group_acc": 0.6052631578947368,
+   "group_f1": 0.5855331262939959,
+   "confusion": [
+    [
+     7,
+     0,
+     4,
+     0
+    ],
+    [
+     2,
+     2,
+     2,
+     0
+    ],
+    [
+     2,
+     0,
+     5,
+     0
+    ],
+    [
+     2,
+     0,
+     3,
+     9
+    ]
+   ],
+   "subsets": {
+    "Bảng C1": [
+     6,
+     16
+    ],
+    "Động lực trong thân bài": [
+     4,
+     8
+    ],
+    "Hoạt động học": [
+     7,
+     14
+    ]
+   }
+  },
+  "K0 Từ khóa giữa kỳ": {
+   "correct": 35,
+   "top1": 0.9210526315789473,
+   "top1_ci": [
+    0.8157894736842105,
+    1.0
+   ],
+   "top3": 0.9736842105263158,
+   "mrr": 0.9482173174872666,
+   "kappa": 0.9183381088825214,
+   "group_acc": 0.9210526315789473,
+   "group_f1": 0.9265188834154351,
+   "confusion": [
+    [
+     10,
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     6,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     6,
+     1
+    ],
+    [
+     0,
+     0,
+     1,
+     13
+    ]
+   ],
+   "subsets": {
+    "Bảng C1": [
+     15,
+     16
+    ],
+    "Động lực trong thân bài": [
+     7,
+     8
+    ],
+    "Hoạt động học": [
+     13,
+     14
+    ]
+   }
+  },
+  "K1 Từ khóa đã lọc": {
+   "correct": 18,
+   "top1": 0.47368421052631576,
+   "top1_ci": [
+    0.3157894736842105,
+    0.631578947368421
+   ],
+   "top3": 0.5263157894736842,
+   "mrr": 0.5366772619788879,
+   "kappa": 0.4559770937723693,
+   "group_acc": 0.6052631578947368,
+   "group_f1": 0.5754440961337512,
+   "confusion": [
+    [
+     7,
+     1,
+     3,
+     0
+    ],
+    [
+     0,
+     3,
+     0,
+     3
+    ],
+    [
+     1,
+     1,
+     3,
+     2
+    ],
+    [
+     2,
+     0,
+     2,
+     10
+    ]
+   ],
+   "subsets": {
+    "Bảng C1": [
+     9,
+     16
+    ],
+    "Động lực trong thân bài": [
+     3,
+     8
+    ],
+    "Hoạt động học": [
+     6,
+     14
+    ]
+   }
+  }
+ },
+ "mcnemar": {
+  "B1 Ngẫu nhiên": {
+   "chi_dx": 17,
+   "chi_kia": 2,
+   "p": 0.000728607177734375
+  },
+  "B2 Jaccard": {
+   "chi_dx": 11,
+   "chi_kia": 1,
+   "p": 0.00634765625
+  },
+  "B3 TF-IDF từ": {
+   "chi_dx": 7,
+   "chi_kia": 0,
+   "p": 0.015625
+  },
+  "B4 TF-IDF ký tự": {
+   "chi_dx": 4,
+   "chi_kia": 1,
+   "p": 0.375
+  },
+  "B5 BM25": {
+   "chi_dx": 8,
+   "chi_kia": 0,
+   "p": 0.0078125
+  },
+  "B6 MiniLM": {
+   "chi_dx": 4,
+   "chi_kia": 0,
+   "p": 0.125
+  },
+  "B7 BGE-small": {
+   "chi_dx": 4,
+   "chi_kia": 1,
+   "p": 0.375
+  },
+  "K0 Từ khóa giữa kỳ": {
+   "chi_dx": 0,
+   "chi_kia": 18,
+   "p": 7.62939453125e-06
+  },
+  "K1 Từ khóa đã lọc": {
+   "chi_dx": 3,
+   "chi_kia": 4,
+   "p": 1.0
+  }
+ },
+ "occlusion": {
+  "E12": [
+   [
+    "was",
+    -0.11933600902557373
+   ],
+   [
+    "audits.",
+    -0.03967154026031494
+   ],
+   [
+    "reasons",
+    -0.03393787145614624
+   ],
+   [
+    "[address",
+    -0.03381335735321045
+   ],
+   [
+    "penetration",
+    -0.03295889496803284
+   ],
+   [
+    "security]",
+    0.023623213171958923
+   ],
+   [
+    "test.",
+    -0.022321313619613647
+   ],
+   [
+    "had",
+    -0.016167819499969482
+   ]
+  ],
+  "K09": [
+   [
+    "engine.",
+    -0.04307836294174194
+   ],
+   [
+    "Google",
+    0.04111367464065552
+   ],
+   [
+    "search",
+    0.03684145212173462
+   ],
+   [
+    "online",
+    0.03006458282470703
+   ],
+   [
+    "you",
+    0.026955366134643555
+   ],
+   [
+    "things",
+    -0.026234567165374756
+   ],
+   [
+    "particular",
+    0.02562105655670166
+   ],
+   [
+    "basically",
+    -0.02549278736114502
+   ]
+  ],
+  "E14": [
+   [
+    "security",
+    0.080595463514328
+   ],
+   [
+    "ignoring",
+    -0.062137216329574585
+   ],
+   [
+    "lose",
+    0.04429247975349426
+   ],
+   [
+    "ended",
+    -0.034011274576187134
+   ],
+   [
+    "these",
+    -0.030354410409927368
+   ],
+   [
+    "compromised,",
+    -0.030114710330963135
+   ],
+   [
+    "We",
+    0.029310673475265503
+   ],
+   [
+    "customer",
+    0.029276221990585327
+   ]
+  ]
+ }
+}

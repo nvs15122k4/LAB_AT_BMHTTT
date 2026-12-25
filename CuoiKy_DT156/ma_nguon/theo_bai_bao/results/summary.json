@@ -1,0 +1,196 @@
+{
+  "n_excerpts": 38,
+  "agreement": 0.8947368421052632,
+  "kappa": 0.8912732474964234,
+  "sdt_counts": {
+    "amotivation": 11,
+    "external": 6,
+    "internal": 7
+  },
+  "b1_mentions": {
+    "Formal": 11,
+    "Semi-formal": 21,
+    "Informal": 20
+  },
+  "saturation": [
+    {
+      "pid": "P1",
+      "wave": 1,
+      "new": 8,
+      "total": 8
+    },
+    {
+      "pid": "P2",
+      "wave": 1,
+      "new": 4,
+      "total": 12
+    },
+    {
+      "pid": "P3",
+      "wave": 1,
+      "new": 2,
+      "total": 14
+    },
+    {
+      "pid": "P4",
+      "wave": 1,
+      "new": 4,
+      "total": 18
+    },
+    {
+      "pid": "P5",
+      "wave": 1,
+      "new": 1,
+      "total": 19
+    },
+    {
+      "pid": "P6",
+      "wave": 2,
+      "new": 0,
+      "total": 19
+    },
+    {
+      "pid": "P7",
+      "wave": 2,
+      "new": 3,
+      "total": 22
+    },
+    {
+      "pid": "P8",
+      "wave": 2,
+      "new": 0,
+      "total": 22
+    },
+    {
+      "pid": "P9",
+      "wave": 2,
+      "new": 1,
+      "total": 23
+    },
+    {
+      "pid": "P10",
+      "wave": 3,
+      "new": 0,
+      "total": 23
+    },
+    {
+      "pid": "P11",
+      "wave": 3,
+      "new": 0,
+      "total": 23
+    },
+    {
+      "pid": "P12",
+      "wave": 3,
+      "new": 0,
+      "total": 23
+    },
+    {
+      "pid": "P13",
+      "wave": 3,
+      "new": 0,
+      "total": 23
+    }
+  ],
+  "recommendations": {
+    "SME, dev mat dong luc, khong co chuyen gia, ngan sach thap": [
+      "Using CR as a learning tool",
+      "Participating in mediated social contact opportunities",
+      "Collaborating in the workplace",
+      "Attending conferences"
+    ],
+    "Doanh nghiep lon, dev co dong luc, co chuyen gia, ngan sach cao": [
+      "Receiving in-context support",
+      "Using CR as a learning tool",
+      "Participating in mediated social contact opportunities",
+      "Collaborating in the workplace",
+      "Searching online",
+      "Seeking help",
+      "Attending employer-sponsored talks",
+      "Referring to optional material",
+      "Reading information and discussion websites",
+      "Attending mandatory training",
+      "Attending conferences",
+      "Taking courses"
+    ],
+    "Sinh vien DT156 tu lam app Android (tu thuc day, khong chuyen gia, ngan sach thap)": [
+      "Using CR as a learning tool",
+      "Participating in mediated social contact opportunities",
+      "Collaborating in the workplace",
+      "Searching online",
+      "Seeking help",
+      "Dung scanner tinh DT156 tren APK cua minh",
+      "Reading information and discussion websites",
+      "Attending conferences",
+      "Taking courses"
+    ]
+  },
+  "checks": [
+    {
+      "item": "So nguoi tham gia",
+      "ours": "13",
+      "paper": "13",
+      "status": "KHOP"
+    },
+    {
+      "item": "Kinh nghiem trung binh (nam)",
+      "ours": "9.38",
+      "paper": "9.35",
+      "status": "LECH"
+    },
+    {
+      "item": "Kinh nghiem trung vi (nam)",
+      "ours": "8",
+      "paper": "8",
+      "status": "KHOP"
+    },
+    {
+      "item": "So cong ty",
+      "ours": "Table 1 khong co cot cong ty",
+      "paper": "15",
+      "status": "KHONG KIEM DUOC"
+    },
+    {
+      "item": "\"Formal learning was the least commonly reported\" (tr.14)",
+      "ours": "it nhat = Formal (11 luot)",
+      "paper": "Formal",
+      "status": "KHOP"
+    },
+    {
+      "item": "\"all opportunities were discussed by multiple individuals\" (tr.7)",
+      "ours": "o it nhat: Attending employer-sponsored talks = 2 nguoi",
+      "paper": ">= 2",
+      "status": "KHOP"
+    },
+    {
+      "item": "\"Three participants reported ... mandatory on-boarding training\" (tr.7)",
+      "ours": "3",
+      "paper": "3",
+      "status": "KHOP"
+    },
+    {
+      "item": "B1 o \"Participating in mediated social contact opportunities\" khong trung nguoi",
+      "ours": "trung P11",
+      "paper": "khong trung",
+      "status": "LECH"
+    },
+    {
+      "item": "K03: P11 trong B1 o \"Taking courses\"",
+      "ours": "khong co",
+      "paper": "co",
+      "status": "LECH"
+    },
+    {
+      "item": "K07: P5 trong B1 o \"Using CR as a learning tool\"",
+      "ours": "khong co",
+      "paper": "co",
+      "status": "LECH"
+    },
+    {
+      "item": "K08: P11 trong B1 o \"Attending conferences\"",
+      "ours": "khong co",
+      "paper": "co",
+      "status": "LECH"
+    }
+  ]
+}

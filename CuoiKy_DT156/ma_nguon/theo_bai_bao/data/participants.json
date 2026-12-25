@@ -1,0 +1,29 @@
+{
+  "_source": "Assal et al. 2025, Journal of Cybersecurity tyaf005, Table 1 (trang 5). Chep nguyen van, khong suy dien.",
+  "_reported_in_text": {
+    "n_participants": 13,
+    "n_companies": 15,
+    "mean_years": 9.35,
+    "median_years": 8,
+    "n_in_person": 3,
+    "n_remote": 10,
+    "n_waves": 3,
+    "n_unique_excerpts": 600,
+    "n_open_codes": 170
+  },
+  "participants": [
+    {"id": "P1",  "gender": "F", "age": 30, "years": 1,  "title": "Software engineer",            "sk": 4, "company": "Large enterprise", "team": 20},
+    {"id": "P2",  "gender": "M", "age": 34, "years": 15, "title": "Software engineer",            "sk": 5, "company": "Large enterprise", "team": 12},
+    {"id": "P3",  "gender": "M", "age": 33, "years": 10, "title": "Software engineer",            "sk": 4, "company": "Large enterprise", "team": 10},
+    {"id": "P4",  "gender": "M", "age": 38, "years": 21, "title": "Software developer",           "sk": 4, "company": "SME",              "team": 7},
+    {"id": "P5",  "gender": "M", "age": 34, "years": 12, "title": "Product manager",              "sk": 5, "company": "Large enterprise", "team": 7},
+    {"id": "P6",  "gender": "F", "age": 26, "years": 3,  "title": "Software engineering analyst", "sk": 3, "company": "Large enterprise", "team": 12},
+    {"id": "P7",  "gender": "M", "age": 33, "years": 4,  "title": "Senior web engineer",          "sk": 4, "company": "SME",              "team": 3},
+    {"id": "P8",  "gender": "M", "age": 34, "years": 5,  "title": "Software developer",           "sk": 3, "company": "Large enterprise", "team": 20},
+    {"id": "P9",  "gender": "M", "age": 33, "years": 8,  "title": "Software engineer",            "sk": 2, "company": "SME",              "team": 5},
+    {"id": "P10", "gender": "M", "age": 37, "years": 20, "title": "Principal software engineer",  "sk": 5, "company": "SME",              "team": 10},
+    {"id": "P11", "gender": "M", "age": 38, "years": 15, "title": "Senior software developer",    "sk": 2, "company": "SME",              "team": 8},
+    {"id": "P12", "gender": "M", "age": 26, "years": 3,  "title": "Software developer",           "sk": 2, "company": "SME",              "team": 4},
+    {"id": "P13", "gender": "F", "age": 27, "years": 5,  "title": "Junior software developer",    "sk": 4, "company": "Large enterprise", "team": 7}
+  ]
+}
